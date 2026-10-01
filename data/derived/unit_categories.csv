@@ -7918,7 +7918,7 @@ unit_id,apn,bedrooms,mar_status,parcel_unit_count,size_class,use_class,rcb_compa
 1320-9th-st-a,4282010006,1,controlled,8,multifamily,five_plus,1
 1320-9th-st-b,4282010006,1,controlled,8,multifamily,five_plus,1
 1320-9th-st-c,4282010006,1,controlled,8,multifamily,five_plus,1
-1320-9th-st-d,4282010006,1,zero_mar,8,multifamily,five_plus,0
+1320-9th-st-d,4282010006,1,controlled,8,multifamily,five_plus,1
 1320-cedar-st,4284028015,2,controlled,1,single,single,0
 1320-franklin-st-a,4267013022,2,controlled,33,multifamily,five_plus,1
 1320-franklin-st-b,4267013022,2,controlled,33,multifamily,five_plus,1
@@ -16103,6 +16103,10 @@ unit_id,apn,bedrooms,mar_status,parcel_unit_count,size_class,use_class,rcb_compa
 2010-ocean-park-blvd-d,4272001016,2,controlled,12,multifamily,five_plus,1
 2010-ocean-park-blvd-e,4272001016,0,controlled,12,multifamily,five_plus,1
 2010-ocean-park-blvd-f,4272001016,0,controlled,12,multifamily,five_plus,1
+2010-virginia-ave-a,4274026023,2,controlled,5,multifamily,unknown,1
+2010-virginia-ave-b,4274026023,2,controlled,5,multifamily,unknown,1
+2010-virginia-ave-c,4274026023,2,controlled,5,multifamily,unknown,1
+2010-virginia-ave-d,4274026023,2,controlled,5,multifamily,unknown,1
 2010-washington-ave,4277024056,2,controlled,1,single,single,0
 2011-10th-st,4284015001,2,controlled,4,multifamily,four,1
 2011-17th-st,4274015007,2,controlled,5,multifamily,five_plus,1
@@ -16130,6 +16134,7 @@ unit_id,apn,bedrooms,mar_status,parcel_unit_count,size_class,use_class,rcb_compa
 2012-pico-blvd-a,4273003003,2,controlled,3,small,commercial,1
 2012-pico-blvd-b,4273003003,2,controlled,3,small,commercial,1
 2012-pico-blvd-c,4273003003,2,controlled,3,small,commercial,1
+2012-virginia-ave,4274026023,1,controlled,5,multifamily,unknown,1
 2012-washington-ave,4277024057,2,controlled,1,single,single,0
 2013-10th-st,4284015021,1,controlled,3,small,three,0
 2013-18th-st-back,4274017014,2,controlled,3,small,three,0
@@ -16201,6 +16206,7 @@ unit_id,apn,bedrooms,mar_status,parcel_unit_count,size_class,use_class,rcb_compa
 2016-delaware-ave,4274020017,1,controlled,5,multifamily,five_plus,1
 2016-euclid-st-12,4284017031,2,controlled,1,single,single,0
 2016-euclid-st-2,4284017021,3+,controlled,1,single,single,0
+2016-euclid-st-7,4284017026,2,zero_mar,1,single,unknown,0
 2016-euclid-st-8,4284017027,0,zero_mar,1,single,single,0
 2016-montana-ave,4277005003,2,controlled,6,multifamily,five_plus,1
 2016-oak-st-a,4272002017,1,controlled,4,multifamily,four,1
@@ -18424,6 +18430,7 @@ unit_id,apn,bedrooms,mar_status,parcel_unit_count,size_class,use_class,rcb_compa
 2224-montana-ave-b,4277003001,1,controlled,14,multifamily,five_plus,1
 2224-montana-ave-c,4277003001,1,controlled,14,multifamily,five_plus,1
 2224-montana-ave-d,4277003001,1,controlled,14,multifamily,five_plus,1
+2224-navy-st,4272014022,2,zero_mar,1,single,unknown,0
 2224-oak-st-a,4272009022,0,controlled,6,multifamily,five_plus,1
 2224-oak-st-b,4272009022,1,controlled,6,multifamily,five_plus,1
 2224-oak-st-c,4272009022,1,controlled,6,multifamily,five_plus,1
@@ -19005,7 +19012,7 @@ unit_id,apn,bedrooms,mar_status,parcel_unit_count,size_class,use_class,rcb_compa
 2301-oak-st-a,4272022019,1,controlled,6,multifamily,five_plus,1
 2301-oak-st-b,4272022019,1,controlled,6,multifamily,five_plus,1
 2301-oak-st-c,4272022019,1,controlled,6,multifamily,five_plus,1
-2301-oak-st-d,4272022019,1,controlled,6,multifamily,five_plus,1
+2301-oak-st-d,4272022019,1,zero_mar,6,multifamily,five_plus,0
 2301-ocean-ave-101,4289023009,0,controlled,36,multifamily,five_plus,1
 2301-ocean-ave-102,4289023009,0,controlled,36,multifamily,five_plus,1
 2301-ocean-ave-104,4289023009,1,controlled,36,multifamily,five_plus,1
@@ -24188,10 +24195,12 @@ unit_id,apn,bedrooms,mar_status,parcel_unit_count,size_class,use_class,rcb_compa
 2820-arizona-ave-3,4267010027,1,controlled,5,multifamily,five_plus,1
 2820-arizona-ave-4,4267010027,2,controlled,5,multifamily,five_plus,1
 2820-arizona-ave-5,4267010027,3+,controlled,5,multifamily,five_plus,1
-2820-exposition-blvd-a,4268019021,2,controlled,4,multifamily,four,1
-2820-exposition-blvd-b,4268019021,2,controlled,4,multifamily,four,1
-2820-exposition-blvd-c,4268019021,2,controlled,4,multifamily,four,1
-2820-exposition-blvd-d,4268019021,2,controlled,4,multifamily,four,1
+2820-exposition-blvd-a,4268019021,2,controlled,6,multifamily,four,1
+2820-exposition-blvd-b,4268019021,2,controlled,6,multifamily,four,1
+2820-exposition-blvd-c,4268019021,2,controlled,6,multifamily,four,1
+2820-exposition-blvd-d,4268019021,2,controlled,6,multifamily,four,1
+2820-exposition-blvd-e,4268019021,0,zero_mar,6,multifamily,four,0
+2820-exposition-blvd-f,4268019021,0,zero_mar,6,multifamily,four,0
 2820-kansas-ave,4274031018,0,zero_mar,1,single,single,0
 2821-2nd-st,4287023028,3+,controlled,2,small,two,0
 2821-2nd-st-1-2,4287023028,1,controlled,2,small,two,0
@@ -25987,7 +25996,8 @@ unit_id,apn,bedrooms,mar_status,parcel_unit_count,size_class,use_class,rcb_compa
 317-ocean-park-blvd,4287008028,3+,controlled,4,multifamily,four,1
 318-17th-st,4279022036,0,zero_mar,1,single,single,0
 318-26th-st,4278004004,2,controlled,1,single,single,0
-318-georgina-ave,4293007033,3+,controlled,1,single,single,0
+318-georgina-ave,4293007033,3+,zero_mar,2,small,single,0
+318-georgina-ave-b,4293007033,0,zero_mar,2,small,single,0
 319-ocean-park-blvd,4287008028,3+,controlled,4,multifamily,four,1
 320-california-ave-21,4292020009,1,controlled,21,multifamily,commercial,1
 320-california-ave-22,4292020009,0,controlled,21,multifamily,commercial,1
@@ -26495,9 +26505,10 @@ unit_id,apn,bedrooms,mar_status,parcel_unit_count,size_class,use_class,rcb_compa
 41-sea-view-ter-a,4290020028,1,controlled,4,multifamily,four,1
 41-sea-view-ter-b,4290020028,1,controlled,4,multifamily,four,1
 41-sea-view-ter-c,4290020028,2,controlled,4,multifamily,four,1
-41-vicente-ter-1-2,4290020020,1,zero_mar,3,small,two,0
-41-vicente-ter-a,4290020020,3+,controlled,3,small,two,0
-41-vicente-ter-b,4290020020,2,controlled,3,small,two,0
+41-vicente-ter,4290020020,3+,zero_mar,4,multifamily,two,0
+41-vicente-ter-1-2,4290020020,1,zero_mar,4,multifamily,two,0
+41-vicente-ter-a,4290020020,3+,controlled,4,multifamily,two,0
+41-vicente-ter-b,4290020020,2,controlled,4,multifamily,two,0
 410-25th-st,4278008012,0,zero_mar,1,single,single,0
 410-california-ave-1,4292013017,1,controlled,7,multifamily,five_plus,1
 410-california-ave-2,4292013017,1,controlled,7,multifamily,five_plus,1
@@ -32123,7 +32134,7 @@ unit_id,apn,bedrooms,mar_status,parcel_unit_count,size_class,use_class,rcb_compa
 848-5th-st-3,4292016010,1,controlled,10,multifamily,five_plus,1
 848-5th-st-4,4292016010,0,controlled,10,multifamily,five_plus,1
 848-5th-st-5,4292016010,1,controlled,10,multifamily,five_plus,1
-848-5th-st-6,4292016010,1,controlled,10,multifamily,five_plus,1
+848-5th-st-6,4292016010,1,zero_mar,10,multifamily,five_plus,0
 848-5th-st-7,4292016010,1,controlled,10,multifamily,five_plus,1
 848-5th-st-8,4292016010,1,controlled,10,multifamily,five_plus,1
 848-5th-st-9,4292016010,1,controlled,10,multifamily,five_plus,1
