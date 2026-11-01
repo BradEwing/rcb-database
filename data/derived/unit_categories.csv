@@ -4303,7 +4303,7 @@ unit_id,apn,bedrooms,mar_status,parcel_unit_count,size_class,use_class,rcb_compa
 1134-9th-st-f,4281035007,3+,controlled,20,multifamily,five_plus,1
 1134-9th-st-g,4281035007,1,controlled,20,multifamily,five_plus,1
 1134-9th-st-h,4281035007,1,controlled,20,multifamily,five_plus,1
-1134-9th-st-i,4281035007,1,zero_mar,20,multifamily,five_plus,0
+1134-9th-st-i,4281035007,1,controlled,20,multifamily,five_plus,1
 1134-9th-st-j,4281035007,1,controlled,20,multifamily,five_plus,1
 1134-chelsea-ave-a,4276003008,2,controlled,8,multifamily,five_plus,1
 1134-chelsea-ave-b,4276003008,2,controlled,8,multifamily,five_plus,1
@@ -14768,7 +14768,7 @@ unit_id,apn,bedrooms,mar_status,parcel_unit_count,size_class,use_class,rcb_compa
 1915-ocean-way-221,4289026008,1,controlled,70,multifamily,five_plus,1
 1915-ocean-way-222,4289026008,1,controlled,70,multifamily,five_plus,1
 1915-ocean-way-223,4289026008,1,controlled,70,multifamily,five_plus,1
-1915-ocean-way-224,4289026008,1,zero_mar,70,multifamily,five_plus,0
+1915-ocean-way-224,4289026008,1,controlled,70,multifamily,five_plus,1
 1915-ocean-way-225,4289026008,1,controlled,70,multifamily,five_plus,1
 1915-ocean-way-226,4289026008,1,controlled,70,multifamily,five_plus,1
 1915-ocean-way-227,4289026008,1,controlled,70,multifamily,five_plus,1
@@ -14776,7 +14776,7 @@ unit_id,apn,bedrooms,mar_status,parcel_unit_count,size_class,use_class,rcb_compa
 1915-ocean-way-229,4289026008,1,controlled,70,multifamily,five_plus,1
 1915-ocean-way-230,4289026008,1,controlled,70,multifamily,five_plus,1
 1915-ocean-way-231,4289026008,1,controlled,70,multifamily,five_plus,1
-1915-ocean-way-301,4289026008,1,zero_mar,70,multifamily,five_plus,0
+1915-ocean-way-301,4289026008,1,controlled,70,multifamily,five_plus,1
 1915-ocean-way-302,4289026008,1,controlled,70,multifamily,five_plus,1
 1915-ocean-way-303,4289026008,1,controlled,70,multifamily,five_plus,1
 1915-ocean-way-304,4289026008,1,controlled,70,multifamily,five_plus,1
@@ -23409,7 +23409,7 @@ unit_id,apn,bedrooms,mar_status,parcel_unit_count,size_class,use_class,rcb_compa
 2715-pico-blvd-3,4274008038,1,controlled,16,multifamily,five_plus,1
 2715-pico-blvd-4,4274008038,1,controlled,16,multifamily,five_plus,1
 2715-pico-blvd-5,4274008038,1,controlled,16,multifamily,five_plus,1
-2715-pico-blvd-6,4274008038,1,controlled,16,multifamily,five_plus,1
+2715-pico-blvd-6,4274008038,1,zero_mar,16,multifamily,five_plus,0
 2715-pico-blvd-7,4274008038,1,controlled,16,multifamily,five_plus,1
 2715-pico-blvd-8,4274008038,2,controlled,16,multifamily,five_plus,1
 2716-3rd-st-1,4287023030,1,controlled,14,multifamily,five_plus,1
@@ -24561,7 +24561,7 @@ unit_id,apn,bedrooms,mar_status,parcel_unit_count,size_class,use_class,rcb_compa
 2921-arizona-ave-10,4267004023,2,controlled,10,multifamily,five_plus,1
 2921-arizona-ave-2,4267004023,2,controlled,10,multifamily,five_plus,1
 2921-arizona-ave-3,4267004023,2,controlled,10,multifamily,five_plus,1
-2921-arizona-ave-4,4267004023,2,zero_mar,10,multifamily,five_plus,0
+2921-arizona-ave-4,4267004023,2,controlled,10,multifamily,five_plus,1
 2921-arizona-ave-5,4267004023,2,controlled,10,multifamily,five_plus,1
 2921-arizona-ave-6,4267004023,2,controlled,10,multifamily,five_plus,1
 2921-arizona-ave-7,4267004023,2,controlled,10,multifamily,five_plus,1
@@ -26226,7 +26226,7 @@ unit_id,apn,bedrooms,mar_status,parcel_unit_count,size_class,use_class,rcb_compa
 326-san-vicente-blvd-k,4293003009,2,controlled,17,multifamily,five_plus,1
 326-san-vicente-blvd-l,4293003009,2,controlled,17,multifamily,five_plus,1
 326-san-vicente-blvd-m,4293003009,2,controlled,17,multifamily,five_plus,1
-326-san-vicente-blvd-n,4293003009,2,zero_mar,17,multifamily,five_plus,0
+326-san-vicente-blvd-n,4293003009,2,controlled,17,multifamily,five_plus,1
 326-san-vicente-blvd-o,4293003009,2,controlled,17,multifamily,five_plus,1
 326-san-vicente-blvd-p,4293003009,2,controlled,17,multifamily,five_plus,1
 326-san-vicente-blvd-r,4293003009,2,controlled,17,multifamily,five_plus,1
@@ -32134,7 +32134,7 @@ unit_id,apn,bedrooms,mar_status,parcel_unit_count,size_class,use_class,rcb_compa
 848-5th-st-3,4292016010,1,controlled,10,multifamily,five_plus,1
 848-5th-st-4,4292016010,0,controlled,10,multifamily,five_plus,1
 848-5th-st-5,4292016010,1,controlled,10,multifamily,five_plus,1
-848-5th-st-6,4292016010,1,zero_mar,10,multifamily,five_plus,0
+848-5th-st-6,4292016010,1,controlled,10,multifamily,five_plus,1
 848-5th-st-7,4292016010,1,controlled,10,multifamily,five_plus,1
 848-5th-st-8,4292016010,1,controlled,10,multifamily,five_plus,1
 848-5th-st-9,4292016010,1,controlled,10,multifamily,five_plus,1
