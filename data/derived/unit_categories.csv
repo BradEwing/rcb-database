@@ -13872,7 +13872,7 @@ unit_id,apn,bedrooms,mar_status,parcel_unit_count,size_class,use_class,rcb_compa
 1819-ocean-park-blvd-d,4273020022,0,controlled,5,multifamily,five_plus,1
 1819-pico-blvd-205,4274017028,1,zero_mar,8,multifamily,five_plus,0
 1819-pico-blvd-211,4274017028,1,zero_mar,8,multifamily,five_plus,0
-1819-pico-blvd-212,4274017028,2,zero_mar,8,multifamily,five_plus,0
+1819-pico-blvd-212,4274017028,2,controlled,8,multifamily,five_plus,1
 1819-pico-blvd-302,4274017028,2,zero_mar,8,multifamily,five_plus,0
 1819-pico-blvd-305,4274017028,1,zero_mar,8,multifamily,five_plus,0
 1819-pico-blvd-311,4274017028,1,zero_mar,8,multifamily,five_plus,0
@@ -24610,7 +24610,7 @@ unit_id,apn,bedrooms,mar_status,parcel_unit_count,size_class,use_class,rcb_compa
 2924-arizona-ave-b,4267011002,1,controlled,4,multifamily,four,1
 2924-arizona-ave-c,4267011002,1,controlled,4,multifamily,four,1
 2924-arizona-ave-d,4267011002,1,controlled,4,multifamily,four,1
-2924-exposition-blvd-1,4268022005,1,controlled,4,multifamily,four,1
+2924-exposition-blvd-1,4268022005,1,zero_mar,4,multifamily,four,0
 2924-exposition-blvd-2,4268022005,2,controlled,4,multifamily,four,1
 2924-exposition-blvd-3,4268022005,1,controlled,4,multifamily,four,1
 2924-exposition-blvd-4,4268022005,2,controlled,4,multifamily,four,1
@@ -27977,7 +27977,7 @@ unit_id,apn,bedrooms,mar_status,parcel_unit_count,size_class,use_class,rcb_compa
 605-san-vicente-blvd-306,4293001031,2,controlled,30,multifamily,five_plus,1
 605-san-vicente-blvd-307,4293001031,2,controlled,30,multifamily,five_plus,1
 605-san-vicente-blvd-308,4293001031,1,controlled,30,multifamily,five_plus,1
-605-san-vicente-blvd-309,4293001031,1,zero_mar,30,multifamily,five_plus,0
+605-san-vicente-blvd-309,4293001031,1,controlled,30,multifamily,five_plus,1
 605-san-vicente-blvd-310,4293001031,2,controlled,30,multifamily,five_plus,1
 605-strand-st,4289005072,2,controlled,1,single,single,0
 606-ashland-ave-a,4287026042,1,controlled,12,multifamily,five_plus,1
