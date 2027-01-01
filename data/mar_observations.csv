@@ -757,6 +757,7 @@ unit_id,observed_at,mar_amount_cents,tenancy_date,source
 1003-ashland-ave-b,2023-09-01,359500,2023-06-01,portal_mar_report
 1003-ashland-ave-b,2025-04-01,325000,2025-04-01,portal_mar_report
 1003-ashland-ave-b,2026-06-07,339500,2026-03-07,mar_tool
+1003-ashland-ave-b,2027-01-01,339500,2026-12-01,mar_tool
 1003-ashland-ave-c,2021-09-01,435000,2021-03-10,portal_mar_report
 1003-ashland-ave-c,2023-07-19,442000,2021-03-10,mar_tool
 1003-ashland-ave-c,2023-09-01,452500,2023-08-28,portal_mar_report
@@ -1566,6 +1567,7 @@ unit_id,observed_at,mar_amount_cents,tenancy_date,source
 1008-17th-st-5,2024-09-01,580000,2024-06-29,portal_mar_report
 1008-17th-st-5,2026-06-07,586000,2024-06-29,mar_tool
 1008-17th-st-5,2026-10-01,593000,2024-06-29,mar_tool
+1008-17th-st-5,2027-01-01,600000,2026-09-19,mar_tool
 1008-17th-st-6,2012-09-01,287800,2010-02-01,portal_mar_report
 1008-17th-st-6,2013-09-01,290700,2010-02-01,portal_mar_report
 1008-17th-st-6,2014-09-01,292100,2010-02-01,portal_mar_report
@@ -5274,6 +5276,7 @@ unit_id,observed_at,mar_amount_cents,tenancy_date,source
 1015-ashland-ave-4,2024-09-01,324300,2022-07-15,portal_mar_report
 1015-ashland-ave-4,2026-06-07,330300,2022-07-15,mar_tool
 1015-ashland-ave-4,2026-10-01,337300,2022-07-15,mar_tool
+1015-ashland-ave-4,2027-01-01,335000,2026-08-21,mar_tool
 1015-ashland-ave-5,2012-09-01,177000,2007-06-01,portal_mar_report
 1015-ashland-ave-5,2013-09-01,178800,2007-06-01,portal_mar_report
 1015-ashland-ave-5,2014-09-01,185000,2014-09-01,portal_mar_report
@@ -6452,6 +6455,7 @@ unit_id,observed_at,mar_amount_cents,tenancy_date,source
 1018-euclid-st-100,2024-09-01,182900,2018-01-22,portal_mar_report
 1018-euclid-st-100,2026-06-07,187100,2018-01-22,mar_tool
 1018-euclid-st-100,2026-10-01,192000,2018-01-22,mar_tool
+1018-euclid-st-100,2027-01-01,170000,2026-06-01,mar_tool
 1018-euclid-st-101,2012-09-01,237300,2010-03-22,portal_mar_report
 1018-euclid-st-101,2013-09-01,239700,2010-03-22,portal_mar_report
 1018-euclid-st-101,2014-09-01,241100,2010-03-22,portal_mar_report
@@ -6593,6 +6597,7 @@ unit_id,observed_at,mar_amount_cents,tenancy_date,source
 1018-euclid-st-205,2024-09-01,330100,2019-03-15,portal_mar_report
 1018-euclid-st-205,2026-06-07,336100,2019-03-15,mar_tool
 1018-euclid-st-205,2026-10-01,343100,2019-03-15,mar_tool
+1018-euclid-st-205,2027-01-01,350000,2026-06-01,mar_tool
 1018-grant-st,2021-09-01,281200,2011-05-21,portal_mar_report
 1018-grant-st,2023-07-19,288200,2011-05-21,mar_tool
 1018-grant-st,2023-09-01,294900,2011-05-21,portal_mar_report
@@ -8241,6 +8246,7 @@ unit_id,observed_at,mar_amount_cents,tenancy_date,source
 1021-michigan-ave-1,2024-09-01,252400,2023-06-01,portal_mar_report
 1021-michigan-ave-1,2026-06-07,258200,2023-06-01,mar_tool
 1021-michigan-ave-1,2026-10-01,264900,2023-06-01,mar_tool
+1021-michigan-ave-1,2027-01-01,249500,2026-10-24,mar_tool
 1021-michigan-ave-2,2021-09-01,55700,,portal_mar_report
 1021-michigan-ave-2,2023-07-19,57400,,mar_tool
 1021-michigan-ave-2,2023-09-01,59000,,portal_mar_report
@@ -8914,6 +8920,7 @@ unit_id,observed_at,mar_amount_cents,tenancy_date,source
 1023-21st-st-3,2024-09-01,394300,2021-12-28,portal_mar_report
 1023-21st-st-3,2026-06-07,400300,2021-12-28,mar_tool
 1023-21st-st-3,2026-10-01,407300,2021-12-28,mar_tool
+1023-21st-st-3,2027-01-01,399500,2026-02-20,mar_tool
 1023-21st-st-4,2012-09-01,108500,,portal_mar_report
 1023-21st-st-4,2013-09-01,109600,,portal_mar_report
 1023-21st-st-4,2014-09-01,110500,,portal_mar_report
@@ -14031,6 +14038,7 @@ unit_id,observed_at,mar_amount_cents,tenancy_date,source
 1033-11th-st-b,2023-09-01,205100,2021-09-01,portal_mar_report
 1033-11th-st-b,2026-06-07,216200,2021-09-01,mar_tool
 1033-11th-st-b,2026-10-01,221800,2021-09-01,mar_tool
+1033-11th-st-b,2027-01-01,243700,2024-11-23,mar_tool
 1033-11th-st-c,2018-09-01,72600,,portal_mar_report
 1033-11th-st-c,2019-09-01,74100,,portal_mar_report
 1033-11th-st-c,2020-09-01,75100,,portal_mar_report
@@ -14185,6 +14193,7 @@ unit_id,observed_at,mar_amount_cents,tenancy_date,source
 1033-3rd-st-104,2024-09-01,307100,2023-01-19,portal_mar_report
 1033-3rd-st-104,2026-06-07,313100,2023-01-19,mar_tool
 1033-3rd-st-104,2026-10-01,299500,2025-11-02,mar_tool
+1033-3rd-st-104,2027-01-01,276500,2025-11-02,mar_tool
 1033-3rd-st-105,2012-09-01,285000,2012-05-22,portal_mar_report
 1033-3rd-st-105,2013-09-01,287900,2012-05-22,portal_mar_report
 1033-3rd-st-105,2014-09-01,289300,2012-05-22,portal_mar_report
@@ -15269,6 +15278,7 @@ unit_id,observed_at,mar_amount_cents,tenancy_date,source
 1034-17th-st-109,2024-09-01,206600,2017-09-01,portal_mar_report
 1034-17th-st-109,2026-06-07,211400,2017-09-01,mar_tool
 1034-17th-st-109,2026-10-01,216900,2017-09-01,mar_tool
+1034-17th-st-109,2027-01-01,429500,2026-02-20,mar_tool
 1034-17th-st-110,2012-09-01,267800,2010-07-01,portal_mar_report
 1034-17th-st-110,2013-09-01,270500,2010-07-01,portal_mar_report
 1034-17th-st-110,2014-09-01,271900,2010-07-01,portal_mar_report
@@ -17384,6 +17394,7 @@ unit_id,observed_at,mar_amount_cents,tenancy_date,source
 1038-12th-st-b,2024-03-23,260000,2024-03-23,portal_mar_report
 1038-12th-st-b,2026-06-07,266000,2024-03-23,mar_tool
 1038-12th-st-b,2026-10-01,272900,2024-03-23,mar_tool
+1038-12th-st-b,2027-01-01,270000,2026-10-03,mar_tool
 1038-12th-st-c,2014-09-01,190000,2014-08-01,portal_mar_report
 1038-12th-st-c,2019-09-01,235000,2019-08-01,portal_mar_report
 1038-12th-st-c,2021-09-01,215000,2021-07-10,portal_mar_report
@@ -21570,10 +21581,12 @@ unit_id,observed_at,mar_amount_cents,tenancy_date,source
 1047-18th-st-g,2024-09-01,179400,2022-05-01,portal_mar_report
 1047-18th-st-g,2026-06-07,183500,2022-05-01,mar_tool
 1047-18th-st-g,2026-10-01,188300,2022-05-01,mar_tool
+1047-18th-st-g,2027-01-01,180000,2026-12-01,mar_tool
 1047-18th-st-h,2023-07-19,166400,2005-06-01,mar_tool
 1047-18th-st-h,2024-09-01,157400,2012-10-06,portal_mar_report
 1047-18th-st-h,2026-06-07,161000,2012-10-06,mar_tool
 1047-18th-st-h,2026-10-01,165200,2012-10-06,mar_tool
+1047-18th-st-h,2027-01-01,185000,2026-11-15,mar_tool
 1047-19th-st-a,2012-09-01,75500,,portal_mar_report
 1047-19th-st-a,2013-09-11,125000,2013-09-11,portal_mar_report
 1047-19th-st-a,2015-09-01,125500,2013-09-11,portal_mar_report
@@ -22877,6 +22890,7 @@ unit_id,observed_at,mar_amount_cents,tenancy_date,source
 1049-21st-st-3,2024-09-01,382300,2015-09-05,portal_mar_report
 1049-21st-st-3,2026-06-07,388300,2015-09-05,mar_tool
 1049-21st-st-3,2026-10-01,395300,2015-09-05,mar_tool
+1049-21st-st-3,2027-01-01,427500,2026-07-01,mar_tool
 1049-21st-st-4,2012-09-01,123000,,portal_mar_report
 1049-21st-st-4,2013-09-01,124200,,portal_mar_report
 1049-21st-st-4,2014-09-01,125200,,portal_mar_report
@@ -22892,6 +22906,7 @@ unit_id,observed_at,mar_amount_cents,tenancy_date,source
 1049-21st-st-4,2024-09-01,367800,2016-08-15,portal_mar_report
 1049-21st-st-4,2026-06-07,373800,2016-08-15,mar_tool
 1049-21st-st-4,2026-10-01,380800,2016-08-15,mar_tool
+1049-21st-st-4,2027-01-01,432000,2025-06-01,mar_tool
 105-palisades-ave,2021-09-01,308600,2008-01-01,portal_mar_report
 105-palisades-ave,2023-07-19,315600,2008-01-01,mar_tool
 105-palisades-ave,2023-09-01,322300,2008-01-01,portal_mar_report
@@ -24119,6 +24134,7 @@ unit_id,observed_at,mar_amount_cents,tenancy_date,source
 1102-11th-st-102,2024-09-01,407100,2023-07-31,portal_mar_report
 1102-11th-st-102,2026-06-07,413100,2023-07-31,mar_tool
 1102-11th-st-102,2026-10-01,420100,2023-07-31,mar_tool
+1102-11th-st-102,2027-01-01,360000,2026-09-21,mar_tool
 1102-11th-st-103,2012-09-01,232200,2009-06-01,portal_mar_report
 1102-11th-st-103,2013-09-01,234500,2009-06-01,portal_mar_report
 1102-11th-st-103,2014-09-01,260000,2013-10-01,portal_mar_report
@@ -24250,6 +24266,7 @@ unit_id,observed_at,mar_amount_cents,tenancy_date,source
 1102-11th-st-205,2024-09-01,442800,2018-05-01,portal_mar_report
 1102-11th-st-205,2026-06-07,448800,2018-05-01,mar_tool
 1102-11th-st-205,2026-10-01,455800,2018-05-01,mar_tool
+1102-11th-st-205,2027-01-01,432500,2026-06-01,mar_tool
 1102-11th-st-206,2021-09-01,366600,2019-08-15,portal_mar_report
 1102-11th-st-206,2023-07-19,326500,2020-12-15,mar_tool
 1102-11th-st-206,2023-09-01,333200,2020-12-15,portal_mar_report
@@ -29248,6 +29265,7 @@ unit_id,observed_at,mar_amount_cents,tenancy_date,source
 1115-5th-st-309,2023-07-19,252500,2012-08-12,mar_tool
 1115-5th-st-309,2026-06-07,363100,2023-05-13,mar_tool
 1115-5th-st-309,2026-10-01,370100,2023-05-13,mar_tool
+1115-5th-st-309,2027-01-01,364100,2026-06-01,mar_tool
 1115-5th-st-310,2023-07-19,256500,2021-06-15,mar_tool
 1115-5th-st-310,2026-06-07,276800,2021-06-15,mar_tool
 1115-5th-st-310,2026-10-01,283800,2021-06-15,mar_tool
@@ -33762,6 +33780,7 @@ unit_id,observed_at,mar_amount_cents,tenancy_date,source
 1123-princeton-st-c,2024-09-01,233000,2021-09-15,portal_mar_report
 1123-princeton-st-c,2026-06-07,238400,2021-09-15,mar_tool
 1123-princeton-st-c,2026-10-01,244600,2021-09-15,mar_tool
+1123-princeton-st-c,2027-01-01,249500,2026-09-01,mar_tool
 1123-washington-ave,2012-09-01,182600,2011-03-01,portal_mar_report
 1123-washington-ave,2013-09-01,184400,2011-03-01,portal_mar_report
 1123-washington-ave,2014-09-01,185800,2011-03-01,portal_mar_report
@@ -35674,6 +35693,7 @@ unit_id,observed_at,mar_amount_cents,tenancy_date,source
 1128-12th-st-1,2024-09-01,314300,2022-01-01,portal_mar_report
 1128-12th-st-1,2026-06-07,320300,2022-01-01,mar_tool
 1128-12th-st-1,2026-10-01,327300,2022-01-01,mar_tool
+1128-12th-st-1,2027-01-01,347300,2021-12-10,mar_tool
 1128-12th-st-10,2012-09-01,139600,2011-03-01,portal_mar_report
 1128-12th-st-10,2013-09-01,141000,2011-03-01,portal_mar_report
 1128-12th-st-10,2014-09-01,142100,2011-03-01,portal_mar_report
@@ -36163,6 +36183,7 @@ unit_id,observed_at,mar_amount_cents,tenancy_date,source
 1128-7th-st-101,2024-09-01,375000,2024-06-10,portal_mar_report
 1128-7th-st-101,2026-06-07,381000,2024-06-10,mar_tool
 1128-7th-st-101,2026-11-01,388000,2024-06-10,mar_tool
+1128-7th-st-101,2027-01-01,391800,2026-09-25,mar_tool
 1128-7th-st-102,2012-09-01,140300,2008-05-01,portal_mar_report
 1128-7th-st-102,2013-09-01,140000,2013-07-01,portal_mar_report
 1128-7th-st-102,2014-09-01,141100,2013-07-01,portal_mar_report
@@ -36249,6 +36270,7 @@ unit_id,observed_at,mar_amount_cents,tenancy_date,source
 1128-7th-st-202,2024-09-01,217600,2021-03-08,portal_mar_report
 1128-7th-st-202,2026-06-07,222600,2021-03-08,mar_tool
 1128-7th-st-202,2026-11-01,228400,2021-03-08,mar_tool
+1128-7th-st-202,2027-01-01,260100,2026-09-01,mar_tool
 1128-7th-st-203,2012-09-01,140400,2001-06-01,portal_mar_report
 1128-7th-st-203,2013-09-01,141800,2001-06-01,portal_mar_report
 1128-7th-st-203,2014-09-01,142900,2001-06-01,portal_mar_report
@@ -36291,6 +36313,7 @@ unit_id,observed_at,mar_amount_cents,tenancy_date,source
 1128-7th-st-205,2023-09-01,281700,2021-12-01,portal_mar_report
 1128-7th-st-205,2026-06-07,375000,2025-01-06,mar_tool
 1128-7th-st-205,2026-11-01,382000,2025-01-06,mar_tool
+1128-7th-st-205,2027-01-01,389500,2026-09-28,mar_tool
 1128-7th-st-301,2012-09-01,175000,2012-01-01,portal_mar_report
 1128-7th-st-301,2013-09-01,176800,2012-01-01,portal_mar_report
 1128-7th-st-301,2014-12-01,240000,2014-12-01,portal_mar_report
@@ -38741,6 +38764,7 @@ unit_id,observed_at,mar_amount_cents,tenancy_date,source
 1133-lincoln-blvd-5,2024-09-01,299300,2021-10-25,portal_mar_report
 1133-lincoln-blvd-5,2026-06-07,295000,2025-05-15,mar_tool
 1133-lincoln-blvd-5,2026-10-01,302000,2025-05-15,mar_tool
+1133-lincoln-blvd-5,2027-01-01,307500,2026-11-01,mar_tool
 1133-lincoln-blvd-6,2012-09-01,154600,2007-07-01,portal_mar_report
 1133-lincoln-blvd-6,2013-09-01,156100,2007-07-01,portal_mar_report
 1133-lincoln-blvd-6,2014-09-01,157300,2007-07-01,portal_mar_report
@@ -39672,6 +39696,7 @@ unit_id,observed_at,mar_amount_cents,tenancy_date,source
 1136-pico-blvd-f,2023-07-19,184500,2022-08-27,mar_tool
 1136-pico-blvd-f,2026-06-07,197500,2025-02-21,mar_tool
 1136-pico-blvd-f,2026-10-01,202600,2025-02-21,mar_tool
+1136-pico-blvd-f,2027-01-01,184200,2025-02-21,mar_tool
 1136-princeton-st-a,2021-09-01,165100,2014-10-05,portal_mar_report
 1136-princeton-st-a,2023-07-19,170100,2014-10-05,mar_tool
 1136-princeton-st-a,2023-09-01,174900,2014-10-05,portal_mar_report
@@ -40910,6 +40935,7 @@ unit_id,observed_at,mar_amount_cents,tenancy_date,source
 1138-9th-st-b,2024-09-01,196800,2013-07-13,portal_mar_report
 1138-9th-st-b,2026-06-07,201300,2013-07-13,mar_tool
 1138-9th-st-b,2026-10-01,206500,2013-07-13,mar_tool
+1138-9th-st-b,2027-01-01,299500,2026-06-01,mar_tool
 1138-9th-st-c,2023-07-19,95200,,mar_tool
 1138-9th-st-c,2023-09-01,97900,,portal_mar_report
 1138-9th-st-c,2024-09-01,100800,,portal_mar_report
@@ -40918,10 +40944,12 @@ unit_id,observed_at,mar_amount_cents,tenancy_date,source
 1138-9th-st-d,2023-07-19,119900,,mar_tool
 1138-9th-st-d,2026-06-07,129900,,mar_tool
 1138-9th-st-d,2026-10-01,133300,,mar_tool
+1138-9th-st-d,2027-01-01,299500,2026-06-25,mar_tool
 1138-9th-st-e,2023-07-19,216100,2018-06-15,mar_tool
 1138-9th-st-e,2024-09-01,228900,2018-06-15,portal_mar_report
 1138-9th-st-e,2026-06-07,234200,2018-06-15,mar_tool
 1138-9th-st-e,2026-10-01,240300,2018-06-15,mar_tool
+1138-9th-st-e,2027-01-01,299500,2026-07-01,mar_tool
 1138-9th-st-f,2023-07-19,350000,2022-01-29,mar_tool
 1138-9th-st-f,2023-09-01,356700,2022-01-29,portal_mar_report
 1138-9th-st-f,2024-09-01,364300,2022-01-29,portal_mar_report
@@ -41057,6 +41085,7 @@ unit_id,observed_at,mar_amount_cents,tenancy_date,source
 1138-euclid-st-6,2024-09-01,232500,2024-06-08,portal_mar_report
 1138-euclid-st-6,2026-06-07,237800,2024-06-08,mar_tool
 1138-euclid-st-6,2026-10-01,215000,2026-04-14,mar_tool
+1138-euclid-st-6,2027-01-01,215000,2026-10-19,mar_tool
 1138-euclid-st-7,2012-09-01,191800,2003-11-01,portal_mar_report
 1138-euclid-st-7,2013-09-01,193700,2003-11-01,portal_mar_report
 1138-euclid-st-7,2014-09-01,229500,2014-03-01,portal_mar_report
@@ -45395,6 +45424,7 @@ unit_id,observed_at,mar_amount_cents,tenancy_date,source
 1211-berkeley-st-7,2023-09-01,167100,2012-09-04,portal_mar_report
 1211-berkeley-st-7,2024-09-01,172100,2012-09-04,portal_mar_report
 1211-berkeley-st-7,2026-06-07,235000,2026-03-03,mar_tool
+1211-berkeley-st-7,2027-01-01,245000,2026-11-27,mar_tool
 1211-berkeley-st-8,2012-09-01,145800,2008-07-01,portal_mar_report
 1211-berkeley-st-8,2013-09-01,147300,2008-07-01,portal_mar_report
 1211-berkeley-st-8,2014-09-01,148500,2008-07-01,portal_mar_report
@@ -46035,6 +46065,7 @@ unit_id,observed_at,mar_amount_cents,tenancy_date,source
 1212-michigan-ave-a,2024-09-01,239400,2021-06-01,portal_mar_report
 1212-michigan-ave-a,2026-06-07,244900,2021-06-01,mar_tool
 1212-michigan-ave-a,2026-10-01,251300,2021-06-01,mar_tool
+1212-michigan-ave-a,2027-01-01,269500,2026-06-01,mar_tool
 1212-michigan-ave-b,2021-09-01,255600,2013-07-31,portal_mar_report
 1212-michigan-ave-b,2023-07-19,262600,2013-07-31,mar_tool
 1212-michigan-ave-b,2023-09-01,269300,2013-07-31,portal_mar_report
@@ -46222,6 +46253,7 @@ unit_id,observed_at,mar_amount_cents,tenancy_date,source
 1214-idaho-ave-1,2024-09-01,293800,2021-11-01,portal_mar_report
 1214-idaho-ave-1,2026-06-07,299500,2025-05-26,mar_tool
 1214-idaho-ave-1,2026-10-01,306500,2025-05-26,mar_tool
+1214-idaho-ave-1,2027-01-01,299500,2026-11-25,mar_tool
 1214-idaho-ave-10,2012-09-01,292800,2009-12-20,portal_mar_report
 1214-idaho-ave-10,2013-09-01,295700,2009-12-20,portal_mar_report
 1214-idaho-ave-10,2014-09-01,330000,2013-10-01,portal_mar_report
@@ -46264,6 +46296,7 @@ unit_id,observed_at,mar_amount_cents,tenancy_date,source
 1214-idaho-ave-3,2024-09-01,241200,2020-06-01,portal_mar_report
 1214-idaho-ave-3,2026-06-07,246700,2020-06-01,mar_tool
 1214-idaho-ave-3,2026-10-01,253100,2020-06-01,mar_tool
+1214-idaho-ave-3,2027-01-01,259500,2026-10-15,mar_tool
 1214-idaho-ave-4,2012-09-01,160300,2009-07-01,portal_mar_report
 1214-idaho-ave-4,2013-09-01,199500,2013-08-01,portal_mar_report
 1214-idaho-ave-4,2014-09-01,200900,2013-08-01,portal_mar_report
@@ -47325,6 +47358,7 @@ unit_id,observed_at,mar_amount_cents,tenancy_date,source
 1218-bay-st-d,2024-09-01,50600,,portal_mar_report
 1218-bay-st-d,2026-06-07,51800,,mar_tool
 1218-bay-st-d,2026-10-01,53100,,mar_tool
+1218-bay-st-d,2027-01-01,200000,2026-12-01,mar_tool
 1219-23rd-st,2023-07-19,46400,,mar_tool
 1219-23rd-st,2026-06-07,50200,,mar_tool
 1219-23rd-st,2026-10-01,51500,,mar_tool
@@ -47915,6 +47949,7 @@ unit_id,observed_at,mar_amount_cents,tenancy_date,source
 1221-11th-st-c,2024-09-01,282600,2023-08-26,portal_mar_report
 1221-11th-st-c,2026-06-07,260000,2025-07-01,mar_tool
 1221-11th-st-c,2026-10-01,266800,2025-07-01,mar_tool
+1221-11th-st-c,2027-01-01,259500,2026-07-01,mar_tool
 1221-19th-st-a,2021-09-01,162100,2006-08-01,portal_mar_report
 1221-19th-st-a,2023-07-19,167000,2006-08-01,mar_tool
 1221-19th-st-a,2023-09-01,171700,2006-08-01,portal_mar_report
@@ -48708,6 +48743,7 @@ unit_id,observed_at,mar_amount_cents,tenancy_date,source
 1221-ocean-ave-804,2026-06-07,1062300,2020-09-30,mar_tool
 1221-ocean-ave-804,2026-10-01,1069300,2020-09-30,mar_tool
 1221-ocean-ave-804,2026-11-01,1180000,2026-08-27,mar_tool
+1221-ocean-ave-804,2027-01-01,1275000,2026-11-28,mar_tool
 1221-ocean-ave-805,2023-07-19,722000,2021-04-30,mar_tool
 1221-ocean-ave-805,2026-06-07,1300000,2025-12-12,mar_tool
 1221-ocean-ave-806,2023-07-19,708800,2001-08-01,mar_tool
@@ -50174,6 +50210,7 @@ unit_id,observed_at,mar_amount_cents,tenancy_date,source
 1225-harvard-st-7,2023-12-01,229500,2023-12-01,portal_mar_report
 1225-harvard-st-7,2026-06-07,229500,2025-06-01,mar_tool
 1225-harvard-st-7,2026-10-01,235500,2025-06-01,mar_tool
+1225-harvard-st-7,2027-01-01,219500,2026-11-15,mar_tool
 1225-harvard-st-8,2021-09-01,311000,2018-05-01,portal_mar_report
 1225-harvard-st-8,2023-07-19,318000,2018-05-01,mar_tool
 1225-harvard-st-8,2023-09-01,324700,2018-05-01,portal_mar_report
@@ -50835,6 +50872,7 @@ unit_id,observed_at,mar_amount_cents,tenancy_date,source
 1227-14th-st-e,2023-07-19,189500,2021-11-01,mar_tool
 1227-14th-st-e,2026-06-07,215000,2025-06-15,mar_tool
 1227-14th-st-e,2026-10-01,220600,2025-06-15,mar_tool
+1227-14th-st-e,2027-01-01,219500,2026-10-01,mar_tool
 1227-14th-st-f,2012-09-01,60500,,portal_mar_report
 1227-14th-st-f,2013-09-01,61100,,portal_mar_report
 1227-14th-st-f,2014-09-01,61600,,portal_mar_report
@@ -53584,10 +53622,12 @@ unit_id,observed_at,mar_amount_cents,tenancy_date,source
 1231-17th-st,2023-09-01,437500,2023-08-01,portal_mar_report
 1231-17th-st,2026-06-07,410000,2024-09-01,mar_tool
 1231-17th-st,2026-10-01,417000,2024-09-01,mar_tool
+1231-17th-st,2027-01-01,417000,2025-01-12,mar_tool
 1231-17th-st-1-2,2021-09-01,205000,2021-01-25,portal_mar_report
 1231-17th-st-1-2,2023-07-19,220000,2023-03-01,mar_tool
 1231-17th-st-1-2,2026-06-07,230000,2024-09-01,mar_tool
 1231-17th-st-1-2,2026-10-01,236000,2024-09-01,mar_tool
+1231-17th-st-1-2,2027-01-01,215000,2026-06-01,mar_tool
 1231-18th-st-1,2023-07-19,422200,,mar_tool
 1231-18th-st-1,2026-06-07,442500,,mar_tool
 1231-18th-st-1,2026-10-01,449500,,mar_tool
@@ -54510,6 +54550,7 @@ unit_id,observed_at,mar_amount_cents,tenancy_date,source
 1233-17th-st,2023-07-19,449500,2023-04-01,mar_tool
 1233-17th-st,2026-06-07,410000,2024-09-01,mar_tool
 1233-17th-st,2026-10-01,417000,2024-09-01,mar_tool
+1233-17th-st,2027-01-01,437000,2025-05-31,mar_tool
 1233-17th-st-a,2021-09-01,419000,2018-02-01,portal_mar_report
 1233-17th-st-a,2023-07-19,426000,2018-02-01,mar_tool
 1233-17th-st-a,2024-09-01,440300,2018-02-01,portal_mar_report
@@ -66775,6 +66816,7 @@ unit_id,observed_at,mar_amount_cents,tenancy_date,source
 1310-20th-st-14,2024-09-01,225000,2024-06-28,portal_mar_report
 1310-20th-st-14,2026-06-07,230200,2024-06-28,mar_tool
 1310-20th-st-14,2026-10-01,236200,2024-06-28,mar_tool
+1310-20th-st-14,2027-01-01,219500,2026-08-03,mar_tool
 1310-20th-st-15,2021-09-01,179600,2013-09-01,portal_mar_report
 1310-20th-st-15,2023-07-19,185000,2022-12-01,mar_tool
 1310-20th-st-15,2024-09-01,190600,2022-12-01,portal_mar_report
@@ -66898,6 +66940,7 @@ unit_id,observed_at,mar_amount_cents,tenancy_date,source
 1310-20th-st-9,2024-09-01,215800,2023-02-22,portal_mar_report
 1310-20th-st-9,2026-06-07,220800,2023-02-22,mar_tool
 1310-20th-st-9,2026-10-01,226500,2023-02-22,mar_tool
+1310-20th-st-9,2027-01-01,215000,2026-08-22,mar_tool
 1310-harvard-st,2012-09-01,215000,2011-10-01,portal_mar_report
 1310-harvard-st,2013-09-01,217200,2011-10-01,portal_mar_report
 1310-harvard-st,2014-09-01,218600,2011-10-01,portal_mar_report
@@ -67830,6 +67873,7 @@ unit_id,observed_at,mar_amount_cents,tenancy_date,source
 1313-9th-st-10,2023-07-19,229500,2023-04-01,mar_tool
 1313-9th-st-10,2024-09-01,236400,2023-04-01,portal_mar_report
 1313-9th-st-10,2026-06-07,249500,2026-03-07,mar_tool
+1313-9th-st-10,2027-01-01,225000,2026-10-10,mar_tool
 1313-9th-st-11,2012-09-01,107500,,portal_mar_report
 1313-9th-st-11,2013-09-01,108600,,portal_mar_report
 1313-9th-st-11,2014-09-01,109500,,portal_mar_report
@@ -68433,6 +68477,7 @@ unit_id,observed_at,mar_amount_cents,tenancy_date,source
 1314-20th-st-5,2024-09-01,289500,2024-08-15,portal_mar_report
 1314-20th-st-5,2026-06-07,295500,2024-08-15,mar_tool
 1314-20th-st-5,2026-10-01,302500,2024-08-15,mar_tool
+1314-20th-st-5,2027-01-01,279500,2026-11-15,mar_tool
 1314-20th-st-6,2012-09-01,185000,2012-09-01,portal_mar_report
 1314-20th-st-6,2014-09-01,199500,2014-07-01,portal_mar_report
 1314-20th-st-6,2015-09-01,200200,2014-07-01,portal_mar_report
@@ -74955,6 +75000,7 @@ unit_id,observed_at,mar_amount_cents,tenancy_date,source
 1332-franklin-st-f,2024-09-01,190600,2023-04-01,portal_mar_report
 1332-franklin-st-f,2026-06-07,195000,2023-04-01,mar_tool
 1332-franklin-st-f,2026-10-01,200100,2023-04-01,mar_tool
+1332-franklin-st-f,2027-01-01,190000,2026-08-07,mar_tool
 1332-oak-st-1,2012-09-01,220000,2011-09-21,portal_mar_report
 1332-oak-st-1,2015-03-15,295000,2015-03-15,portal_mar_report
 1332-oak-st-1,2017-01-26,328400,2017-01-26,portal_mar_report
@@ -76125,6 +76171,7 @@ unit_id,observed_at,mar_amount_cents,tenancy_date,source
 1336-ocean-park-blvd-a,2021-09-01,257100,2019-06-17,portal_mar_report
 1336-ocean-park-blvd-a,2023-07-19,257000,2020-09-15,mar_tool
 1336-ocean-park-blvd-a,2026-06-07,250000,2020-09-15,mar_tool
+1336-ocean-park-blvd-a,2027-01-01,347000,2025-04-12,mar_tool
 1336-ocean-park-blvd-b,2012-12-01,172900,2012-12-01,portal_mar_report
 1336-ocean-park-blvd-b,2014-09-01,174300,2012-12-01,portal_mar_report
 1336-ocean-park-blvd-b,2015-09-01,175000,2012-12-01,portal_mar_report
@@ -87473,6 +87520,7 @@ unit_id,observed_at,mar_amount_cents,tenancy_date,source
 1431-ocean-ave-219,2024-09-01,293900,2020-06-23,portal_mar_report
 1431-ocean-ave-219,2026-06-07,320500,2025-06-26,mar_tool
 1431-ocean-ave-219,2026-10-01,344000,2026-07-15,mar_tool
+1431-ocean-ave-219,2027-01-01,356000,2026-11-23,mar_tool
 1431-ocean-ave-220,2023-07-19,365100,2020-01-03,mar_tool
 1431-ocean-ave-220,2023-09-01,371800,2020-01-03,portal_mar_report
 1431-ocean-ave-220,2024-09-01,329500,2024-03-30,portal_mar_report
@@ -87780,6 +87828,7 @@ unit_id,observed_at,mar_amount_cents,tenancy_date,source
 1431-ocean-ave-718,2023-07-19,250600,2020-01-11,mar_tool
 1431-ocean-ave-718,2026-06-07,291500,2025-07-13,mar_tool
 1431-ocean-ave-718,2026-10-01,298500,2025-07-13,mar_tool
+1431-ocean-ave-718,2027-01-01,278500,2026-10-17,mar_tool
 1431-ocean-ave-719,2023-07-19,405900,2018-05-01,mar_tool
 1431-ocean-ave-719,2026-06-07,390000,2025-02-07,mar_tool
 1431-ocean-ave-719,2026-10-01,397000,2025-02-07,mar_tool
@@ -87806,6 +87855,7 @@ unit_id,observed_at,mar_amount_cents,tenancy_date,source
 1431-ocean-ave-807,2023-07-19,329500,2022-11-03,mar_tool
 1431-ocean-ave-807,2026-06-07,353100,2023-08-15,mar_tool
 1431-ocean-ave-807,2026-10-01,360100,2023-08-15,mar_tool
+1431-ocean-ave-807,2027-01-01,346000,2026-11-09,mar_tool
 1431-ocean-ave-808,2023-07-19,250100,2020-05-24,mar_tool
 1431-ocean-ave-808,2026-06-07,184100,2023-12-13,mar_tool
 1431-ocean-ave-808,2026-10-01,188900,2023-12-13,mar_tool
@@ -88782,6 +88832,7 @@ unit_id,observed_at,mar_amount_cents,tenancy_date,source
 1433-25th-st-2,2024-03-04,235000,2024-03-04,portal_mar_report
 1433-25th-st-2,2026-06-07,240400,2024-03-04,mar_tool
 1433-25th-st-2,2026-10-01,246700,2024-03-04,mar_tool
+1433-25th-st-2,2027-01-01,269900,2026-10-26,mar_tool
 1433-25th-st-3,2012-09-01,76400,,portal_mar_report
 1433-25th-st-3,2013-09-01,240000,2013-09-01,portal_mar_report
 1433-25th-st-3,2014-09-01,240000,2014-09-01,portal_mar_report
@@ -89565,6 +89616,7 @@ unit_id,observed_at,mar_amount_cents,tenancy_date,source
 1434-10th-st-7,2023-09-01,339500,2023-08-25,portal_mar_report
 1434-10th-st-7,2026-06-07,320000,2025-05-16,mar_tool
 1434-10th-st-7,2026-10-01,327000,2025-05-16,mar_tool
+1434-10th-st-7,2027-01-01,299500,2026-12-01,mar_tool
 1434-10th-st-8,2012-09-01,185700,2002-03-01,portal_mar_report
 1434-10th-st-8,2013-09-01,199500,2012-02-15,portal_mar_report
 1434-10th-st-8,2014-09-01,200900,2012-02-15,portal_mar_report
@@ -93127,6 +93179,7 @@ unit_id,observed_at,mar_amount_cents,tenancy_date,source
 1443-9th-st-d,2023-07-19,299500,2022-07-15,mar_tool
 1443-9th-st-d,2026-06-07,319800,2022-07-15,mar_tool
 1443-9th-st-d,2026-09-01,380000,2026-02-07,mar_tool
+1443-9th-st-d,2027-01-01,370000,2026-11-07,mar_tool
 1443-9th-st-e,2021-09-01,213100,2019-09-01,portal_mar_report
 1443-9th-st-e,2023-07-19,239500,2023-03-15,mar_tool
 1443-9th-st-e,2023-10-01,239500,2023-10-01,portal_mar_report
@@ -93887,6 +93940,7 @@ unit_id,observed_at,mar_amount_cents,tenancy_date,source
 1445-9th-st-204,2024-09-01,370400,2018-04-27,portal_mar_report
 1445-9th-st-204,2026-06-07,275900,2024-06-24,mar_tool
 1445-9th-st-204,2026-10-01,282900,2024-06-24,mar_tool
+1445-9th-st-204,2027-01-01,308000,2026-09-22,mar_tool
 1445-9th-st-205,2016-09-01,187400,2010-01-27,portal_mar_report
 1445-9th-st-205,2018-09-01,419500,2018-04-11,portal_mar_report
 1445-9th-st-205,2019-09-01,423900,2018-04-11,portal_mar_report
@@ -95163,6 +95217,7 @@ unit_id,observed_at,mar_amount_cents,tenancy_date,source
 1451-franklin-st-4,2024-09-01,317100,2023-07-10,portal_mar_report
 1451-franklin-st-4,2026-06-07,299500,2025-07-21,mar_tool
 1451-franklin-st-4,2026-10-01,306500,2025-07-21,mar_tool
+1451-franklin-st-4,2027-01-01,309500,2026-11-23,mar_tool
 1451-franklin-st-5,2012-09-01,71900,,portal_mar_report
 1451-franklin-st-5,2013-09-01,72600,,portal_mar_report
 1451-franklin-st-5,2014-09-01,73200,,portal_mar_report
@@ -96259,6 +96314,7 @@ unit_id,observed_at,mar_amount_cents,tenancy_date,source
 1455-4th-st-204,2024-09-01,212300,2022-04-27,portal_mar_report
 1455-4th-st-204,2026-06-07,258600,2025-08-22,mar_tool
 1455-4th-st-204,2026-10-01,265300,2025-08-22,mar_tool
+1455-4th-st-204,2027-01-01,228700,2026-04-18,mar_tool
 1455-4th-st-205,2012-09-01,175800,2009-09-04,portal_mar_report
 1455-4th-st-205,2013-09-01,222500,2013-08-30,portal_mar_report
 1455-4th-st-205,2014-12-08,218000,2014-12-08,portal_mar_report
@@ -96312,6 +96368,7 @@ unit_id,observed_at,mar_amount_cents,tenancy_date,source
 1455-4th-st-208,2023-09-01,234700,2023-07-29,portal_mar_report
 1455-4th-st-208,2026-06-07,257700,2024-12-31,mar_tool
 1455-4th-st-208,2026-10-01,264400,2024-12-31,mar_tool
+1455-4th-st-208,2027-01-01,237200,2026-07-15,mar_tool
 1455-4th-st-209,2012-09-01,213400,2008-07-04,portal_mar_report
 1455-4th-st-209,2013-09-01,237000,2012-11-25,portal_mar_report
 1455-4th-st-209,2015-03-29,252500,2015-03-29,portal_mar_report
@@ -96348,6 +96405,7 @@ unit_id,observed_at,mar_amount_cents,tenancy_date,source
 1455-4th-st-211,2024-09-01,271700,2024-03-31,portal_mar_report
 1455-4th-st-211,2026-06-07,277700,2024-03-31,mar_tool
 1455-4th-st-211,2026-10-01,284700,2024-03-31,mar_tool
+1455-4th-st-211,2027-01-01,257900,2026-07-11,mar_tool
 1455-4th-st-301,2021-09-01,253200,2020-11-25,portal_mar_report
 1455-4th-st-301,2023-07-19,260200,2020-11-25,mar_tool
 1455-4th-st-301,2023-09-01,245700,2023-07-15,portal_mar_report
@@ -98046,6 +98104,7 @@ unit_id,observed_at,mar_amount_cents,tenancy_date,source
 1507-princeton-st-f,2024-09-01,258200,2017-03-20,portal_mar_report
 1507-princeton-st-f,2026-06-07,264100,2017-03-20,mar_tool
 1507-princeton-st-f,2026-10-01,271000,2017-03-20,mar_tool
+1507-princeton-st-f,2027-01-01,240000,2026-11-01,mar_tool
 1507-stanford-st-1,2012-09-01,240000,2004-06-16,portal_mar_report
 1507-stanford-st-1,2013-09-01,242400,2004-06-16,portal_mar_report
 1507-stanford-st-1,2014-09-01,243800,2004-06-16,portal_mar_report
@@ -99431,6 +99490,7 @@ unit_id,observed_at,mar_amount_cents,tenancy_date,source
 1517-11th-st-10,2023-07-19,179500,2022-10-01,mar_tool
 1517-11th-st-10,2026-06-07,180000,2025-02-20,mar_tool
 1517-11th-st-10,2026-10-01,184700,2025-02-20,mar_tool
+1517-11th-st-10,2027-01-01,180000,2026-10-10,mar_tool
 1517-11th-st-2,2012-09-01,111600,2002-09-01,portal_mar_report
 1517-11th-st-2,2013-09-01,137500,2013-08-01,portal_mar_report
 1517-11th-st-2,2014-09-01,138600,2013-08-01,portal_mar_report
@@ -100024,6 +100084,7 @@ unit_id,observed_at,mar_amount_cents,tenancy_date,source
 1517-princeton-st-6,2024-03-15,315000,2024-03-15,portal_mar_report
 1517-princeton-st-6,2026-06-07,321000,2024-03-15,mar_tool
 1517-princeton-st-6,2026-10-01,328000,2024-03-15,mar_tool
+1517-princeton-st-6,2027-01-01,289500,2026-11-15,mar_tool
 1517-stanford-st-1,2012-09-01,171300,,portal_mar_report
 1517-stanford-st-1,2013-09-01,173000,,portal_mar_report
 1517-stanford-st-1,2014-09-01,174400,,portal_mar_report
@@ -100398,6 +100459,7 @@ unit_id,observed_at,mar_amount_cents,tenancy_date,source
 1518-14th-st-17,2023-07-19,81900,,mar_tool
 1518-14th-st-17,2026-06-07,88700,,mar_tool
 1518-14th-st-17,2026-10-01,91000,,mar_tool
+1518-14th-st-17,2027-01-01,192800,2026-10-21,mar_tool
 1518-14th-st-18,2023-07-19,115200,,mar_tool
 1518-14th-st-18,2026-06-07,124800,,mar_tool
 1518-14th-st-18,2026-10-01,128000,,mar_tool
@@ -105758,6 +105820,7 @@ unit_id,observed_at,mar_amount_cents,tenancy_date,source
 1531-10th-st-b,2024-02-15,250000,2024-02-15,portal_mar_report
 1531-10th-st-b,2026-06-07,255800,2024-02-15,mar_tool
 1531-10th-st-b,2026-10-01,262500,2024-02-15,mar_tool
+1531-10th-st-b,2027-01-01,255000,2026-03-01,mar_tool
 1531-10th-st-c,2019-09-01,133600,2009-09-22,portal_mar_report
 1531-10th-st-c,2020-09-01,135500,2009-09-22,portal_mar_report
 1531-10th-st-c,2021-09-01,137800,2009-09-22,portal_mar_report
@@ -115336,6 +115399,7 @@ unit_id,observed_at,mar_amount_cents,tenancy_date,source
 1731-franklin-st-2,2024-09-01,239900,2021-04-15,portal_mar_report
 1731-franklin-st-2,2026-06-07,245000,2025-08-05,mar_tool
 1731-franklin-st-2,2026-10-01,251400,2025-08-05,mar_tool
+1731-franklin-st-2,2027-01-01,230000,2026-12-01,mar_tool
 1731-franklin-st-3,2023-09-01,260800,2019-05-23,portal_mar_report
 1731-franklin-st-3,2026-06-07,249500,2025-03-23,mar_tool
 1731-franklin-st-3,2026-10-01,256000,2025-03-23,mar_tool
@@ -115430,6 +115494,7 @@ unit_id,observed_at,mar_amount_cents,tenancy_date,source
 1731-pico-blvd-24,2024-09-01,201200,2022-08-05,portal_mar_report
 1731-pico-blvd-24,2026-06-07,205800,2022-08-05,mar_tool
 1731-pico-blvd-24,2026-10-01,211200,2022-08-05,mar_tool
+1731-pico-blvd-24,2027-01-01,189500,2026-07-20,mar_tool
 1731-pico-blvd-25,2020-09-01,76300,,portal_mar_report
 1731-pico-blvd-25,2023-07-19,79900,,mar_tool
 1731-pico-blvd-25,2023-09-01,82100,,portal_mar_report
@@ -119741,6 +119806,7 @@ unit_id,observed_at,mar_amount_cents,tenancy_date,source
 1811-18th-st-b,2023-09-01,221000,2022-06-01,portal_mar_report
 1811-18th-st-b,2026-06-07,225000,2024-10-01,mar_tool
 1811-18th-st-b,2026-10-01,230900,2024-10-01,mar_tool
+1811-18th-st-b,2027-01-01,227500,2026-11-15,mar_tool
 1811-18th-st-c,2018-09-01,173100,2005-06-15,portal_mar_report
 1811-18th-st-c,2019-09-01,176600,2005-06-15,portal_mar_report
 1811-18th-st-c,2020-09-01,179100,2005-06-15,portal_mar_report
@@ -121352,6 +121418,7 @@ unit_id,observed_at,mar_amount_cents,tenancy_date,source
 1817-euclid-st-4,2023-11-15,339500,2023-11-15,portal_mar_report
 1817-euclid-st-4,2026-06-07,345500,2023-11-15,mar_tool
 1817-euclid-st-4,2026-10-01,352500,2023-11-15,mar_tool
+1817-euclid-st-4,2027-01-01,329500,2026-12-15,mar_tool
 1817-oak-st-a,2023-07-19,199800,2004-08-21,mar_tool
 1817-oak-st-a,2026-06-07,216500,2004-08-21,mar_tool
 1817-oak-st-a,2026-10-01,222100,2004-08-21,mar_tool
@@ -121437,6 +121504,7 @@ unit_id,observed_at,mar_amount_cents,tenancy_date,source
 1818-16th-st-6,2023-07-19,0,,mar_tool
 1818-16th-st-6,2026-06-07,234400,2001-08-01,mar_tool
 1818-16th-st-6,2026-08-01,215900,2026-01-28,mar_tool
+1818-16th-st-6,2027-01-01,225400,2026-01-28,mar_tool
 1818-16th-st-7,2023-07-19,0,,mar_tool
 1818-16th-st-8,2012-09-01,90000,,portal_mar_report
 1818-16th-st-8,2013-09-01,95200,2010-09-01,portal_mar_report
@@ -121877,6 +121945,7 @@ unit_id,observed_at,mar_amount_cents,tenancy_date,source
 1819-pico-blvd-205,2026-06-07,0,,mar_tool
 1819-pico-blvd-211,2026-06-07,0,,mar_tool
 1819-pico-blvd-212,2026-06-07,0,,mar_tool
+1819-pico-blvd-212,2027-01-01,215000,2026-11-25,mar_tool
 1819-pico-blvd-302,2026-06-07,0,,mar_tool
 1819-pico-blvd-305,2026-06-07,0,,mar_tool
 1819-pico-blvd-311,2026-06-07,0,,mar_tool
@@ -127055,6 +127124,7 @@ unit_id,observed_at,mar_amount_cents,tenancy_date,source
 1850-11th-st-5,2024-09-01,372600,2023-04-07,portal_mar_report
 1850-11th-st-5,2026-06-07,378600,2023-04-07,mar_tool
 1850-11th-st-5,2026-10-01,385600,2023-04-07,mar_tool
+1850-11th-st-5,2027-01-01,389500,2025-10-27,mar_tool
 1850-11th-st-6,2012-09-01,117000,,portal_mar_report
 1850-11th-st-6,2013-09-01,118200,,portal_mar_report
 1850-11th-st-6,2014-09-01,119100,,portal_mar_report
@@ -127229,6 +127299,7 @@ unit_id,observed_at,mar_amount_cents,tenancy_date,source
 1851-euclid-st-c,2024-09-01,254500,2023-11-17,portal_mar_report
 1851-euclid-st-c,2026-06-07,260400,2023-11-17,mar_tool
 1851-euclid-st-c,2026-10-01,267200,2023-11-17,mar_tool
+1851-euclid-st-c,2027-01-01,274500,2026-10-15,mar_tool
 1851-euclid-st-d,2023-07-19,399500,2023-03-10,mar_tool
 1851-euclid-st-d,2026-06-07,420000,2025-10-11,mar_tool
 1852-10th-st,2021-09-01,64400,,portal_mar_report
@@ -128193,6 +128264,7 @@ unit_id,observed_at,mar_amount_cents,tenancy_date,source
 1901-6th-st-206,2023-09-01,255700,2021-02-05,portal_mar_report
 1901-6th-st-206,2026-06-07,279500,2025-02-01,mar_tool
 1901-6th-st-206,2026-10-01,286500,2025-02-01,mar_tool
+1901-6th-st-206,2027-01-01,289500,2026-12-01,mar_tool
 1901-6th-st-207,2012-09-01,77900,,portal_mar_report
 1901-6th-st-207,2013-09-01,78700,,portal_mar_report
 1901-6th-st-207,2014-09-01,79300,,portal_mar_report
@@ -130106,6 +130178,7 @@ unit_id,observed_at,mar_amount_cents,tenancy_date,source
 1916-idaho-ave,2024-09-01,267800,2022-02-14,portal_mar_report
 1916-idaho-ave,2026-06-07,273800,2022-02-14,mar_tool
 1916-idaho-ave,2026-10-01,280800,2022-02-14,mar_tool
+1916-idaho-ave,2027-01-01,295000,2026-11-25,mar_tool
 1916-montana-ave,2012-12-01,285000,2012-12-01,portal_mar_report
 1916-montana-ave,2014-09-01,286400,2012-12-01,portal_mar_report
 1916-montana-ave,2015-09-01,295000,2015-03-01,portal_mar_report
@@ -140207,6 +140280,7 @@ unit_id,observed_at,mar_amount_cents,tenancy_date,source
 2021-ocean-ave-115,2024-09-01,379300,2021-10-20,portal_mar_report
 2021-ocean-ave-115,2026-06-07,385300,2021-10-20,mar_tool
 2021-ocean-ave-115,2026-10-01,392300,2021-10-20,mar_tool
+2021-ocean-ave-115,2027-01-01,445000,2026-12-01,mar_tool
 2021-ocean-ave-116,2012-09-01,128800,,portal_mar_report
 2021-ocean-ave-116,2019-09-01,130800,,portal_mar_report
 2021-ocean-ave-116,2020-09-01,132600,,portal_mar_report
@@ -140315,6 +140389,7 @@ unit_id,observed_at,mar_amount_cents,tenancy_date,source
 2021-ocean-ave-206,2023-07-19,262000,2021-06-01,mar_tool
 2021-ocean-ave-206,2026-06-07,334000,2024-08-22,mar_tool
 2021-ocean-ave-206,2026-10-01,341000,2024-08-22,mar_tool
+2021-ocean-ave-206,2027-01-01,318500,2026-09-01,mar_tool
 2021-ocean-ave-207,2023-07-19,267000,2021-07-01,mar_tool
 2021-ocean-ave-207,2026-06-07,287300,2021-07-01,mar_tool
 2021-ocean-ave-207,2026-10-01,294300,2021-07-01,mar_tool
@@ -140394,6 +140469,7 @@ unit_id,observed_at,mar_amount_cents,tenancy_date,source
 2021-ocean-ave-307,2023-07-19,343400,2022-12-01,mar_tool
 2021-ocean-ave-307,2026-06-07,318500,2024-09-15,mar_tool
 2021-ocean-ave-307,2026-10-01,325500,2024-09-15,mar_tool
+2021-ocean-ave-307,2027-01-01,318500,2026-12-01,mar_tool
 2021-ocean-ave-308,2023-07-19,108600,,mar_tool
 2021-ocean-ave-308,2026-06-07,117500,,mar_tool
 2021-ocean-ave-308,2026-10-01,120600,,mar_tool
@@ -140472,6 +140548,7 @@ unit_id,observed_at,mar_amount_cents,tenancy_date,source
 2022-cloverfield-blvd-a,2024-09-01,84600,,portal_mar_report
 2022-cloverfield-blvd-a,2026-06-07,86500,,mar_tool
 2022-cloverfield-blvd-a,2026-10-01,88700,,mar_tool
+2022-cloverfield-blvd-a,2027-01-01,76300,2026-08-06,mar_tool
 2022-cloverfield-blvd-b,2021-09-01,70500,,portal_mar_report
 2022-cloverfield-blvd-b,2023-07-19,72600,,mar_tool
 2022-cloverfield-blvd-b,2023-09-01,74600,,portal_mar_report
@@ -143512,6 +143589,7 @@ unit_id,observed_at,mar_amount_cents,tenancy_date,source
 2046-14th-st-1,2024-09-01,307900,2019-05-07,portal_mar_report
 2046-14th-st-1,2026-06-07,313900,2019-05-07,mar_tool
 2046-14th-st-1,2026-10-01,320900,2019-05-07,mar_tool
+2046-14th-st-1,2027-01-01,280000,2026-06-19,mar_tool
 2046-14th-st-10,2023-07-19,169000,2013-01-12,mar_tool
 2046-14th-st-10,2026-06-07,183000,2013-01-12,mar_tool
 2046-14th-st-10,2026-10-01,187800,2013-01-12,mar_tool
@@ -143747,6 +143825,7 @@ unit_id,observed_at,mar_amount_cents,tenancy_date,source
 209-montana-ave-103,2024-09-01,264300,2022-05-01,portal_mar_report
 209-montana-ave-103,2026-06-07,270300,2022-05-01,mar_tool
 209-montana-ave-103,2026-10-01,277300,2022-05-01,mar_tool
+209-montana-ave-103,2027-01-01,279500,2026-02-18,mar_tool
 209-montana-ave-104,2019-09-01,237100,2014-05-01,portal_mar_report
 209-montana-ave-104,2021-03-01,229500,2021-03-01,portal_mar_report
 209-montana-ave-104,2023-07-19,236400,2021-03-01,mar_tool
@@ -144501,6 +144580,7 @@ unit_id,observed_at,mar_amount_cents,tenancy_date,source
 2102-oak-st-b,2023-09-01,260200,2017-10-01,portal_mar_report
 2102-oak-st-b,2026-06-07,273800,2017-10-01,mar_tool
 2102-oak-st-b,2026-10-01,280800,2017-10-01,mar_tool
+2102-oak-st-b,2027-01-01,275000,2026-12-10,mar_tool
 2102-oak-st-c,2020-09-01,236600,2015-08-01,portal_mar_report
 2102-oak-st-c,2021-09-01,240500,2015-08-01,portal_mar_report
 2102-oak-st-c,2023-07-19,247500,2015-08-01,mar_tool
@@ -144884,6 +144964,7 @@ unit_id,observed_at,mar_amount_cents,tenancy_date,source
 2107-oak-st-1,2024-09-01,333800,2021-10-21,portal_mar_report
 2107-oak-st-1,2026-06-07,339800,2021-10-21,mar_tool
 2107-oak-st-1,2026-10-01,346800,2021-10-21,mar_tool
+2107-oak-st-1,2027-01-01,346500,2024-11-07,mar_tool
 2107-oak-st-a,2012-09-01,224500,2012-07-20,portal_mar_report
 2107-oak-st-a,2013-09-01,68400,,portal_mar_report
 2107-oak-st-a,2014-09-01,68900,,portal_mar_report
@@ -144911,6 +144992,7 @@ unit_id,observed_at,mar_amount_cents,tenancy_date,source
 2107-oak-st-b,2023-09-01,118700,2004-04-01,portal_mar_report
 2107-oak-st-b,2026-06-07,379500,2024-10-01,mar_tool
 2107-oak-st-b,2026-10-01,386500,2024-10-01,mar_tool
+2107-oak-st-b,2027-01-01,370000,2025-09-29,mar_tool
 2107-oak-st-c,2016-09-01,202700,2014-07-01,portal_mar_report
 2107-oak-st-c,2019-09-01,217000,2014-07-01,portal_mar_report
 2107-oak-st-c,2020-09-01,220000,2014-07-01,portal_mar_report
@@ -148324,6 +148406,7 @@ unit_id,observed_at,mar_amount_cents,tenancy_date,source
 2127-20th-st-a,2024-09-01,290300,2018-06-01,portal_mar_report
 2127-20th-st-a,2026-06-07,289500,2025-07-01,mar_tool
 2127-20th-st-a,2026-10-01,296500,2025-07-01,mar_tool
+2127-20th-st-a,2027-01-01,299500,2025-12-07,mar_tool
 2127-20th-st-b,2012-09-01,293600,2004-06-01,portal_mar_report
 2127-20th-st-b,2013-09-01,296500,2004-06-01,portal_mar_report
 2127-20th-st-b,2018-09-01,329500,2018-08-16,portal_mar_report
@@ -149627,6 +149710,7 @@ unit_id,observed_at,mar_amount_cents,tenancy_date,source
 220-bay-st-103,2024-09-01,235000,2024-08-24,portal_mar_report
 220-bay-st-103,2026-06-07,240400,2024-08-24,mar_tool
 220-bay-st-103,2026-10-01,246700,2024-08-24,mar_tool
+220-bay-st-103,2027-01-01,235000,2026-11-15,mar_tool
 220-bay-st-104,2012-09-01,81900,,portal_mar_report
 220-bay-st-104,2013-10-01,219500,2013-10-01,portal_mar_report
 220-bay-st-104,2015-05-01,225000,2015-05-01,portal_mar_report
@@ -149773,6 +149857,7 @@ unit_id,observed_at,mar_amount_cents,tenancy_date,source
 220-bay-st-206,2024-09-01,271300,2021-04-01,portal_mar_report
 220-bay-st-206,2026-06-07,255200,2024-03-06,mar_tool
 220-bay-st-206,2026-10-01,261800,2024-03-06,mar_tool
+220-bay-st-206,2027-01-01,250000,2026-12-19,mar_tool
 220-bay-st-207,2021-09-01,251100,2013-05-04,portal_mar_report
 220-bay-st-207,2023-07-19,258100,2013-05-04,mar_tool
 220-bay-st-207,2023-09-01,289500,2023-07-01,portal_mar_report
@@ -152303,6 +152388,7 @@ unit_id,observed_at,mar_amount_cents,tenancy_date,source
 2216-ocean-park-blvd-d,2024-09-01,97200,,portal_mar_report
 2216-ocean-park-blvd-d,2026-06-07,99400,,mar_tool
 2216-ocean-park-blvd-d,2026-10-01,102000,,mar_tool
+2216-ocean-park-blvd-d,2027-01-01,293000,2026-10-01,mar_tool
 2217-20th-st,2012-09-01,187800,2010-08-15,portal_mar_report
 2217-20th-st,2013-09-01,189700,2010-08-15,portal_mar_report
 2217-20th-st,2014-09-01,191100,2010-08-15,portal_mar_report
@@ -153677,6 +153763,7 @@ unit_id,observed_at,mar_amount_cents,tenancy_date,source
 2224-oak-st-d,2023-09-01,184300,2011-04-15,portal_mar_report
 2224-oak-st-d,2026-06-07,325500,2023-12-01,mar_tool
 2224-oak-st-d,2026-10-01,332500,2023-12-01,mar_tool
+2224-oak-st-d,2027-01-01,326500,2026-06-12,mar_tool
 2224-oak-st-e,2012-09-01,97200,2000-08-01,portal_mar_report
 2224-oak-st-e,2013-09-01,98200,2000-08-01,portal_mar_report
 2224-oak-st-e,2014-09-01,99000,2000-08-01,portal_mar_report
@@ -156282,6 +156369,7 @@ unit_id,observed_at,mar_amount_cents,tenancy_date,source
 2251-20th-st-a,2023-07-19,86900,,mar_tool
 2251-20th-st-a,2026-06-07,94100,,mar_tool
 2251-20th-st-a,2026-10-01,96500,,mar_tool
+2251-20th-st-a,2027-01-01,185000,2026-09-20,mar_tool
 2251-20th-st-b,2021-09-01,124900,2001-07-01,portal_mar_report
 2251-20th-st-b,2023-07-19,128600,2001-07-01,mar_tool
 2251-20th-st-b,2026-06-07,195000,2025-02-01,mar_tool
@@ -158559,6 +158647,7 @@ unit_id,observed_at,mar_amount_cents,tenancy_date,source
 2301-oak-st-b,2023-09-01,235000,2023-05-20,portal_mar_report
 2301-oak-st-b,2026-06-07,247700,2023-05-20,mar_tool
 2301-oak-st-b,2026-10-01,254100,2023-05-20,mar_tool
+2301-oak-st-b,2027-01-01,235000,2026-10-20,mar_tool
 2301-oak-st-c,2021-09-01,172900,2020-07-10,portal_mar_report
 2301-oak-st-c,2023-07-19,175100,2021-07-01,mar_tool
 2301-oak-st-c,2023-09-01,185000,2023-03-01,portal_mar_report
@@ -167242,6 +167331,7 @@ unit_id,observed_at,mar_amount_cents,tenancy_date,source
 2402-3rd-st-109,2024-09-01,209100,2022-08-01,portal_mar_report
 2402-3rd-st-109,2026-06-07,213900,2022-08-01,mar_tool
 2402-3rd-st-109,2026-10-01,219500,2022-08-01,mar_tool
+2402-3rd-st-109,2027-01-01,199500,2026-11-15,mar_tool
 2402-3rd-st-110,2012-09-01,151300,2001-11-01,portal_mar_report
 2402-3rd-st-110,2013-09-01,152800,2001-11-01,portal_mar_report
 2402-3rd-st-110,2014-09-01,154000,2001-11-01,portal_mar_report
@@ -169618,6 +169708,7 @@ unit_id,observed_at,mar_amount_cents,tenancy_date,source
 2419-ocean-park-blvd-f,2024-04-06,177500,2024-04-06,portal_mar_report
 2419-ocean-park-blvd-f,2026-06-07,181600,2024-04-06,mar_tool
 2419-ocean-park-blvd-f,2026-10-01,186300,2024-04-06,mar_tool
+2419-ocean-park-blvd-f,2027-01-01,185000,2026-10-12,mar_tool
 2419-ocean-park-blvd-g,2012-12-01,97500,2012-12-01,portal_mar_report
 2419-ocean-park-blvd-g,2014-09-01,98300,2012-12-01,portal_mar_report
 2419-ocean-park-blvd-g,2015-09-01,105000,2015-07-10,portal_mar_report
@@ -171831,6 +171922,7 @@ unit_id,observed_at,mar_amount_cents,tenancy_date,source
 2435-oak-st,2024-09-01,263400,2019-06-15,portal_mar_report
 2435-oak-st,2026-06-07,269400,2019-06-15,mar_tool
 2435-oak-st,2026-10-01,276400,2019-06-15,mar_tool
+2435-oak-st,2027-01-01,279500,2026-11-15,mar_tool
 2435-oak-st-a,2021-09-01,159500,2021-07-01,portal_mar_report
 2435-oak-st-a,2023-07-19,169500,2022-08-15,mar_tool
 2435-oak-st-a,2023-09-01,169500,2023-07-15,portal_mar_report
@@ -175932,6 +176024,7 @@ unit_id,observed_at,mar_amount_cents,tenancy_date,source
 2501-pico-blvd-103,2023-09-01,253700,2022-01-20,portal_mar_report
 2501-pico-blvd-103,2026-06-07,210000,2024-09-08,mar_tool
 2501-pico-blvd-103,2026-11-01,215500,2024-09-08,mar_tool
+2501-pico-blvd-103,2027-01-01,248300,2026-07-29,mar_tool
 2501-pico-blvd-104,2012-09-06,171000,2012-09-06,portal_mar_report
 2501-pico-blvd-104,2013-09-11,184000,2013-09-11,portal_mar_report
 2501-pico-blvd-104,2015-09-01,184700,2013-09-11,portal_mar_report
@@ -176035,6 +176128,7 @@ unit_id,observed_at,mar_amount_cents,tenancy_date,source
 2501-pico-blvd-121,2024-09-01,210000,2024-08-07,portal_mar_report
 2501-pico-blvd-121,2026-06-07,214800,2024-08-07,mar_tool
 2501-pico-blvd-121,2026-11-01,220400,2024-08-07,mar_tool
+2501-pico-blvd-121,2027-01-01,248300,2026-06-19,mar_tool
 2501-pico-blvd-122,2023-07-19,229500,2022-07-30,mar_tool
 2501-pico-blvd-122,2023-09-01,235900,2022-07-30,portal_mar_report
 2501-pico-blvd-122,2026-06-07,230000,2025-03-29,mar_tool
@@ -176064,6 +176158,7 @@ unit_id,observed_at,mar_amount_cents,tenancy_date,source
 2501-pico-blvd-128,2023-09-01,235900,2022-08-11,portal_mar_report
 2501-pico-blvd-128,2026-06-07,210000,2024-09-20,mar_tool
 2501-pico-blvd-128,2026-11-01,215500,2024-09-20,mar_tool
+2501-pico-blvd-128,2027-01-01,248300,2026-07-10,mar_tool
 2501-pico-blvd-129,2023-07-19,229500,2022-08-01,mar_tool
 2501-pico-blvd-129,2023-10-13,224000,2023-10-13,portal_mar_report
 2501-pico-blvd-129,2026-06-07,229200,2023-10-13,mar_tool
@@ -176123,6 +176218,7 @@ unit_id,observed_at,mar_amount_cents,tenancy_date,source
 2501-pico-blvd-207,2024-09-01,210000,2024-08-24,portal_mar_report
 2501-pico-blvd-207,2026-06-07,214800,2024-08-24,mar_tool
 2501-pico-blvd-207,2026-11-01,220400,2024-08-24,mar_tool
+2501-pico-blvd-207,2027-01-01,220600,2026-08-07,mar_tool
 2501-pico-blvd-221,2023-07-19,229000,2023-01-28,mar_tool
 2501-pico-blvd-221,2024-09-01,227000,2024-07-20,portal_mar_report
 2501-pico-blvd-221,2026-06-07,224100,2025-09-06,mar_tool
@@ -176153,15 +176249,18 @@ unit_id,observed_at,mar_amount_cents,tenancy_date,source
 2501-pico-blvd-303,2023-07-19,237400,2019-08-20,mar_tool
 2501-pico-blvd-303,2026-06-07,230000,2025-05-10,mar_tool
 2501-pico-blvd-303,2026-11-01,236000,2025-05-10,mar_tool
+2501-pico-blvd-303,2027-01-01,220600,2026-08-11,mar_tool
 2501-pico-blvd-304,2023-07-19,214500,2018-02-07,mar_tool
 2501-pico-blvd-304,2026-06-07,236000,2023-05-19,mar_tool
 2501-pico-blvd-304,2026-11-01,242100,2023-05-19,mar_tool
 2501-pico-blvd-305,2023-07-19,227800,2019-02-01,mar_tool
 2501-pico-blvd-305,2026-06-07,224100,2025-08-13,mar_tool
 2501-pico-blvd-305,2026-11-01,229900,2025-08-13,mar_tool
+2501-pico-blvd-305,2027-01-01,248300,2026-06-11,mar_tool
 2501-pico-blvd-306,2023-07-19,225300,2019-07-28,mar_tool
 2501-pico-blvd-306,2026-06-07,236000,2023-08-26,mar_tool
 2501-pico-blvd-306,2026-11-01,242100,2023-08-26,mar_tool
+2501-pico-blvd-306,2027-01-01,248300,2026-05-11,mar_tool
 2501-pico-blvd-307,2023-07-19,234000,2023-05-08,mar_tool
 2501-pico-blvd-307,2026-06-07,246500,2023-05-08,mar_tool
 2501-pico-blvd-307,2026-11-01,252900,2023-05-08,mar_tool
@@ -176206,9 +176305,11 @@ unit_id,observed_at,mar_amount_cents,tenancy_date,source
 2501-pico-blvd-401,2026-06-07,224100,2025-09-10,mar_tool
 2501-pico-blvd-402,2023-07-19,202400,2017-06-29,mar_tool
 2501-pico-blvd-402,2026-06-07,239100,2025-09-03,mar_tool
+2501-pico-blvd-402,2027-01-01,242000,2026-05-11,mar_tool
 2501-pico-blvd-403,2023-07-19,87700,,mar_tool
 2501-pico-blvd-403,2026-06-07,224100,2025-08-01,mar_tool
 2501-pico-blvd-403,2026-11-01,229900,2025-08-01,mar_tool
+2501-pico-blvd-403,2027-01-01,245200,2026-07-08,mar_tool
 2501-pico-blvd-404,2023-07-19,209700,2017-12-31,mar_tool
 2501-pico-blvd-404,2026-06-07,210000,2025-09-03,mar_tool
 2501-pico-blvd-405,2023-07-19,208800,2019-05-11,mar_tool
@@ -176317,6 +176418,7 @@ unit_id,observed_at,mar_amount_cents,tenancy_date,source
 2501-pico-blvd-523,2023-07-19,234000,2023-04-26,mar_tool
 2501-pico-blvd-523,2026-06-07,230000,2025-02-09,mar_tool
 2501-pico-blvd-523,2026-11-01,236000,2025-02-09,mar_tool
+2501-pico-blvd-523,2027-01-01,215000,2026-11-28,mar_tool
 2501-pico-blvd-524,2023-07-19,205000,2019-02-09,mar_tool
 2501-pico-blvd-524,2026-06-07,229200,2023-10-08,mar_tool
 2501-pico-blvd-524,2026-11-01,235200,2023-10-08,mar_tool
@@ -176334,6 +176436,7 @@ unit_id,observed_at,mar_amount_cents,tenancy_date,source
 2501-pico-blvd-529,2023-07-19,209000,2019-09-17,mar_tool
 2501-pico-blvd-529,2026-06-07,226400,2019-09-17,mar_tool
 2501-pico-blvd-529,2026-11-01,232300,2019-09-17,mar_tool
+2501-pico-blvd-529,2027-01-01,248300,2026-05-14,mar_tool
 2501-pico-blvd-530,2023-07-19,229500,2022-07-01,mar_tool
 2501-pico-blvd-530,2026-06-07,230000,2025-07-01,mar_tool
 2501-pico-blvd-530,2026-11-01,236000,2025-07-01,mar_tool
@@ -176418,6 +176521,7 @@ unit_id,observed_at,mar_amount_cents,tenancy_date,source
 2501-pico-blvd-607,2018-03-16,189500,2018-03-16,portal_mar_report
 2501-pico-blvd-607,2023-07-19,205300,2018-03-16,mar_tool
 2501-pico-blvd-607,2026-06-07,234100,2025-10-10,mar_tool
+2501-pico-blvd-607,2027-01-01,242000,2026-07-06,mar_tool
 2501-pico-blvd-621,2012-09-01,149000,2012-08-07,portal_mar_report
 2501-pico-blvd-621,2013-09-01,159000,2013-08-24,portal_mar_report
 2501-pico-blvd-621,2014-09-01,160300,2013-08-24,portal_mar_report
@@ -176488,6 +176592,7 @@ unit_id,observed_at,mar_amount_cents,tenancy_date,source
 2501-pico-blvd-705,2023-07-19,229500,2022-07-11,mar_tool
 2501-pico-blvd-705,2026-06-07,229200,2023-09-01,mar_tool
 2501-pico-blvd-705,2026-11-01,235200,2023-09-01,mar_tool
+2501-pico-blvd-705,2027-01-01,248300,2026-05-30,mar_tool
 2501-pico-blvd-706,2023-07-19,136300,2005-05-01,mar_tool
 2501-pico-blvd-706,2026-06-07,147600,2005-05-01,mar_tool
 2501-pico-blvd-706,2026-11-01,151400,2005-05-01,mar_tool
@@ -176555,6 +176660,7 @@ unit_id,observed_at,mar_amount_cents,tenancy_date,source
 2501-pico-blvd-735,2023-07-19,229500,2022-07-30,mar_tool
 2501-pico-blvd-735,2026-06-07,220000,2025-03-29,mar_tool
 2501-pico-blvd-735,2026-11-01,225700,2025-03-29,mar_tool
+2501-pico-blvd-735,2027-01-01,248300,2026-05-28,mar_tool
 2501-pico-blvd-736,2023-07-19,229500,2022-07-02,mar_tool
 2501-pico-blvd-736,2026-06-07,254700,2023-12-20,mar_tool
 2501-pico-blvd-736,2026-11-01,261300,2023-12-20,mar_tool
@@ -176575,6 +176681,7 @@ unit_id,observed_at,mar_amount_cents,tenancy_date,source
 2501-pico-blvd-742,2023-07-19,229500,2022-08-12,mar_tool
 2501-pico-blvd-742,2026-06-07,248600,2022-08-12,mar_tool
 2501-pico-blvd-742,2026-11-01,255100,2022-08-12,mar_tool
+2501-pico-blvd-742,2027-01-01,248300,2026-07-09,mar_tool
 2501-pico-blvd-743,2023-07-19,201900,2018-12-13,mar_tool
 2501-pico-blvd-743,2026-06-07,210000,2024-11-02,mar_tool
 2501-pico-blvd-743,2026-11-01,215500,2024-11-02,mar_tool
@@ -179306,6 +179413,7 @@ unit_id,observed_at,mar_amount_cents,tenancy_date,source
 2522-21st-st,2024-09-01,296300,2021-08-01,portal_mar_report
 2522-21st-st,2026-06-07,302300,2021-08-01,mar_tool
 2522-21st-st,2026-10-01,309300,2021-08-01,mar_tool
+2522-21st-st,2027-01-01,310000,2026-11-16,mar_tool
 2522-21st-st-1-2,2021-09-01,168600,2008-03-14,portal_mar_report
 2522-21st-st-1-2,2023-07-19,173700,2008-03-14,mar_tool
 2522-21st-st-1-2,2023-09-01,178600,2008-03-14,portal_mar_report
@@ -179840,6 +179948,7 @@ unit_id,observed_at,mar_amount_cents,tenancy_date,source
 2525-beverley-ave-2,2026-06-07,142600,,mar_tool
 2525-beverley-ave-2,2026-08-01,145900,,mar_tool
 2525-beverley-ave-2,2026-10-01,149700,,mar_tool
+2525-beverley-ave-2,2027-01-01,450000,2026-09-01,mar_tool
 2525-beverley-ave-3,2012-09-01,230000,2012-07-05,portal_mar_report
 2525-beverley-ave-3,2013-09-01,232300,2012-07-05,portal_mar_report
 2525-beverley-ave-3,2014-09-01,233700,2012-07-05,portal_mar_report
@@ -179943,6 +180052,7 @@ unit_id,observed_at,mar_amount_cents,tenancy_date,source
 2525-beverley-ave-9,2026-06-07,266000,2014-02-11,mar_tool
 2525-beverley-ave-9,2026-08-01,272000,2014-02-11,mar_tool
 2525-beverley-ave-9,2026-10-01,279000,2014-02-11,mar_tool
+2525-beverley-ave-9,2027-01-01,429000,2025-06-01,mar_tool
 2525-euclid-st,2012-09-01,185000,2012-06-01,portal_mar_report
 2525-euclid-st,2013-09-01,186900,2012-06-01,portal_mar_report
 2525-euclid-st,2014-09-01,188300,2012-06-01,portal_mar_report
@@ -180553,6 +180663,7 @@ unit_id,observed_at,mar_amount_cents,tenancy_date,source
 2535-kansas-ave-104,2024-09-01,180000,2015-01-02,portal_mar_report
 2535-kansas-ave-104,2026-06-07,229500,2025-03-10,mar_tool
 2535-kansas-ave-104,2026-10-01,235500,2025-03-10,mar_tool
+2535-kansas-ave-104,2027-01-01,219500,2026-12-01,mar_tool
 2535-kansas-ave-105,2012-09-01,132700,2004-10-09,portal_mar_report
 2535-kansas-ave-105,2013-11-01,147600,2013-11-01,portal_mar_report
 2535-kansas-ave-105,2014-11-15,157600,2014-11-15,portal_mar_report
@@ -180835,6 +180946,7 @@ unit_id,observed_at,mar_amount_cents,tenancy_date,source
 2536-28th-st-2,2024-09-01,206500,2021-12-01,portal_mar_report
 2536-28th-st-2,2026-06-07,211200,2021-12-01,mar_tool
 2536-28th-st-2,2026-10-01,216700,2021-12-01,mar_tool
+2536-28th-st-2,2027-01-01,199500,2026-10-15,mar_tool
 2536-28th-st-3,2012-09-01,115200,2010-05-01,portal_mar_report
 2536-28th-st-3,2013-09-01,116400,,portal_mar_report
 2536-28th-st-3,2015-02-01,159500,2015-02-01,portal_mar_report
@@ -181919,6 +182031,7 @@ unit_id,observed_at,mar_amount_cents,tenancy_date,source
 2603-3rd-st-4,2024-09-01,338600,2023-04-15,portal_mar_report
 2603-3rd-st-4,2026-06-07,344600,2023-04-15,mar_tool
 2603-3rd-st-4,2026-10-01,351600,2023-04-15,mar_tool
+2603-3rd-st-4,2027-01-01,301600,2026-10-01,mar_tool
 2603-3rd-st-5,2012-09-01,153300,2005-08-26,portal_mar_report
 2603-3rd-st-5,2013-09-01,154800,2005-08-26,portal_mar_report
 2603-3rd-st-5,2014-09-01,156000,2005-08-26,portal_mar_report
@@ -181963,6 +182076,7 @@ unit_id,observed_at,mar_amount_cents,tenancy_date,source
 2603-3rd-st-7,2024-09-01,349300,2021-11-01,portal_mar_report
 2603-3rd-st-7,2026-06-07,355300,2021-01-11,mar_tool
 2603-3rd-st-7,2026-10-01,362300,2021-01-11,mar_tool
+2603-3rd-st-7,2027-01-01,355800,2026-06-22,mar_tool
 2603-3rd-st-8,2012-09-01,64400,,portal_mar_report
 2603-3rd-st-8,2013-09-01,65000,,portal_mar_report
 2603-3rd-st-8,2014-09-01,65500,,portal_mar_report
@@ -182347,6 +182461,7 @@ unit_id,observed_at,mar_amount_cents,tenancy_date,source
 2608-22nd-st,2024-09-01,293800,2022-03-01,portal_mar_report
 2608-22nd-st,2026-06-07,299800,2022-03-01,mar_tool
 2608-22nd-st,2026-10-01,306800,2022-03-01,mar_tool
+2608-22nd-st,2027-01-01,299500,2026-05-07,mar_tool
 2608-23rd-st,2023-07-19,117500,,mar_tool
 2608-23rd-st,2026-06-07,127300,,mar_tool
 2608-23rd-st,2026-10-01,130600,,mar_tool
@@ -182508,6 +182623,7 @@ unit_id,observed_at,mar_amount_cents,tenancy_date,source
 2610-22nd-st,2024-09-01,299500,2023-10-21,portal_mar_report
 2610-22nd-st,2026-06-07,375500,2024-05-17,mar_tool
 2610-22nd-st,2026-10-01,382500,2024-05-17,mar_tool
+2610-22nd-st,2027-01-01,379500,2026-03-21,mar_tool
 2610-23rd-st,2023-07-19,128600,,mar_tool
 2610-23rd-st,2026-06-07,139300,,mar_tool
 2610-23rd-st,2026-10-01,142900,,mar_tool
@@ -182741,6 +182857,7 @@ unit_id,observed_at,mar_amount_cents,tenancy_date,source
 2612-santa-monica-blvd-4,2024-09-01,189200,2009-12-27,portal_mar_report
 2612-santa-monica-blvd-4,2026-06-07,259500,2025-07-26,mar_tool
 2612-santa-monica-blvd-4,2026-10-01,266200,2025-07-26,mar_tool
+2612-santa-monica-blvd-4,2027-01-01,257500,2026-12-01,mar_tool
 2612-santa-monica-blvd-5,2021-09-01,100600,2014-11-07,portal_mar_report
 2612-santa-monica-blvd-5,2023-07-19,103600,2014-11-07,mar_tool
 2612-santa-monica-blvd-5,2023-09-01,106500,2014-11-07,portal_mar_report
@@ -183688,6 +183805,7 @@ unit_id,observed_at,mar_amount_cents,tenancy_date,source
 2618-2nd-st-b,2023-07-19,395900,2020-08-25,mar_tool
 2618-2nd-st-b,2023-09-01,402600,2020-08-25,portal_mar_report
 2618-2nd-st-b,2026-06-07,440000,2023-08-25,mar_tool
+2618-2nd-st-b,2027-01-01,402000,2025-04-21,mar_tool
 2618-2nd-st-c,2017-09-01,349500,2017-09-01,portal_mar_report
 2618-2nd-st-c,2019-09-01,359900,2017-08-15,portal_mar_report
 2618-2nd-st-c,2021-09-01,367000,2017-08-15,portal_mar_report
@@ -188829,6 +188947,7 @@ unit_id,observed_at,mar_amount_cents,tenancy_date,source
 2639-21st-st,2024-09-01,282300,2018-08-01,portal_mar_report
 2639-21st-st,2026-06-07,288300,2018-08-01,mar_tool
 2639-21st-st,2026-10-01,295300,2018-08-01,mar_tool
+2639-21st-st,2027-01-01,359500,2026-11-01,mar_tool
 2639-3rd-st,2021-09-01,295700,2000-08-31,portal_mar_report
 2639-3rd-st,2023-07-19,302700,2000-08-31,mar_tool
 2639-3rd-st,2023-09-01,309400,2000-08-31,portal_mar_report
@@ -189235,6 +189354,7 @@ unit_id,observed_at,mar_amount_cents,tenancy_date,source
 2643-centinela-ave-41,2023-07-19,232500,2022-06-01,mar_tool
 2643-centinela-ave-41,2026-06-07,251900,2022-06-01,mar_tool
 2643-centinela-ave-41,2026-10-01,258400,2022-06-01,mar_tool
+2643-centinela-ave-41,2027-01-01,232500,2026-11-25,mar_tool
 2643-centinela-ave-42,2023-07-19,125500,2007-08-04,mar_tool
 2643-centinela-ave-42,2026-06-07,136000,2007-08-04,mar_tool
 2643-centinela-ave-42,2026-10-01,139500,2007-08-04,mar_tool
@@ -191092,6 +191212,7 @@ unit_id,observed_at,mar_amount_cents,tenancy_date,source
 2700-neilson-way-335,2026-06-07,459500,2025-12-09,mar_tool
 2700-neilson-way-336,2023-07-19,476500,2021-05-29,mar_tool
 2700-neilson-way-336,2026-06-07,509500,2025-11-15,mar_tool
+2700-neilson-way-336,2027-01-01,560000,2026-12-01,mar_tool
 2700-neilson-way-421,2023-07-19,533100,2007-10-15,mar_tool
 2700-neilson-way-421,2026-06-07,553400,2007-10-15,mar_tool
 2700-neilson-way-421,2026-10-01,560400,2007-10-15,mar_tool
@@ -191189,6 +191310,7 @@ unit_id,observed_at,mar_amount_cents,tenancy_date,source
 2700-neilson-way-622,2023-07-19,660000,2022-01-04,mar_tool
 2700-neilson-way-622,2026-06-07,600000,2024-10-31,mar_tool
 2700-neilson-way-622,2026-10-01,607000,2024-10-31,mar_tool
+2700-neilson-way-622,2027-01-01,607100,2024-10-31,mar_tool
 2700-neilson-way-623,2023-07-19,382500,2021-10-15,mar_tool
 2700-neilson-way-623,2026-06-07,461100,2024-06-18,mar_tool
 2700-neilson-way-623,2026-10-01,468100,2024-06-18,mar_tool
@@ -191362,6 +191484,7 @@ unit_id,observed_at,mar_amount_cents,tenancy_date,source
 2700-neilson-way-934,2023-07-19,352800,2019-07-12,mar_tool
 2700-neilson-way-934,2026-06-07,373100,2019-07-12,mar_tool
 2700-neilson-way-934,2026-10-01,380100,2019-07-12,mar_tool
+2700-neilson-way-934,2027-01-01,405000,2026-11-25,mar_tool
 2700-neilson-way-935,2023-07-19,500200,2013-09-28,mar_tool
 2700-neilson-way-935,2026-06-07,520500,2013-09-28,mar_tool
 2700-neilson-way-935,2026-10-01,527500,2013-09-28,mar_tool
@@ -192475,6 +192598,7 @@ unit_id,observed_at,mar_amount_cents,tenancy_date,source
 2709-4th-st-1,2024-09-01,315100,2011-12-08,portal_mar_report
 2709-4th-st-1,2026-06-07,321100,2011-12-08,mar_tool
 2709-4th-st-1,2026-10-01,328100,2011-12-08,mar_tool
+2709-4th-st-1,2027-01-01,425000,2026-11-06,mar_tool
 2709-4th-st-2,2023-07-19,325900,2020-06-01,mar_tool
 2709-4th-st-2,2023-09-01,332600,2020-06-01,portal_mar_report
 2709-4th-st-2,2024-09-01,340200,2020-06-01,portal_mar_report
@@ -193281,6 +193405,7 @@ unit_id,observed_at,mar_amount_cents,tenancy_date,source
 2720-broadway,2024-09-01,228500,2020-11-01,portal_mar_report
 2720-broadway,2026-06-07,233800,2020-11-01,mar_tool
 2720-broadway,2026-10-01,239900,2020-11-01,mar_tool
+2720-broadway,2027-01-01,256000,2024-10-01,mar_tool
 2720-pico-blvd-2728,2023-07-19,0,,mar_tool
 2721-2nd-st-101,2017-09-01,104000,,portal_mar_report
 2721-2nd-st-101,2018-09-01,107000,,portal_mar_report
@@ -194063,6 +194188,7 @@ unit_id,observed_at,mar_amount_cents,tenancy_date,source
 2727-6th-st-103,2024-09-01,399500,2024-07-01,portal_mar_report
 2727-6th-st-103,2026-06-07,399500,2025-07-25,mar_tool
 2727-6th-st-103,2026-10-01,406500,2025-07-25,mar_tool
+2727-6th-st-103,2027-01-01,379500,2026-11-13,mar_tool
 2727-6th-st-103a,2021-09-01,340000,2020-12-22,portal_mar_report
 2727-6th-st-103a,2023-07-19,347000,2020-12-22,mar_tool
 2727-6th-st-103a,2023-09-01,339500,2023-03-30,portal_mar_report
@@ -195173,6 +195299,7 @@ unit_id,observed_at,mar_amount_cents,tenancy_date,source
 2800-neilson-way-502,2023-07-19,525600,2012-11-26,mar_tool
 2800-neilson-way-502,2026-06-07,545900,2012-11-26,mar_tool
 2800-neilson-way-502,2026-10-01,552900,2012-11-26,mar_tool
+2800-neilson-way-502,2027-01-01,630000,2026-12-09,mar_tool
 2800-neilson-way-503,2023-07-19,403000,2016-03-06,mar_tool
 2800-neilson-way-503,2026-06-07,387000,2025-03-12,mar_tool
 2800-neilson-way-503,2026-10-01,394000,2025-03-12,mar_tool
@@ -198464,6 +198591,7 @@ unit_id,observed_at,mar_amount_cents,tenancy_date,source
 2900-4th-st-15,2023-09-01,88100,2010-09-28,portal_mar_report
 2900-4th-st-15,2026-06-07,92800,2010-09-28,mar_tool
 2900-4th-st-15,2026-10-01,95200,2010-09-28,mar_tool
+2900-4th-st-15,2027-01-01,121100,2026-10-23,mar_tool
 2900-4th-st-16,2020-09-01,81800,2010-09-28,portal_mar_report
 2900-4th-st-16,2021-09-01,68000,,portal_mar_report
 2900-4th-st-16,2023-07-19,70000,,mar_tool
@@ -198754,6 +198882,7 @@ unit_id,observed_at,mar_amount_cents,tenancy_date,source
 2901-4th-st-209,2024-01-19,450000,2024-01-19,portal_mar_report
 2901-4th-st-209,2026-06-07,456000,2024-01-19,mar_tool
 2901-4th-st-209,2026-10-01,463000,2024-01-19,mar_tool
+2901-4th-st-209,2027-01-01,450000,2025-09-17,mar_tool
 2901-4th-st-210,2012-10-27,214500,2012-10-27,portal_mar_report
 2901-4th-st-210,2015-03-17,239500,2015-03-17,portal_mar_report
 2901-4th-st-210,2016-09-01,242000,2015-03-17,portal_mar_report
@@ -198781,12 +198910,14 @@ unit_id,observed_at,mar_amount_cents,tenancy_date,source
 2901-4th-st-211,2024-09-01,357100,2023-08-18,portal_mar_report
 2901-4th-st-211,2026-06-07,363100,2023-08-18,mar_tool
 2901-4th-st-211,2026-10-01,370100,2023-08-18,mar_tool
+2901-4th-st-211,2027-01-01,351900,2024-10-11,mar_tool
 2901-4th-st-212,2021-09-01,341000,2018-05-16,portal_mar_report
 2901-4th-st-212,2023-07-19,348000,2018-05-16,mar_tool
 2901-4th-st-212,2023-09-01,354700,2018-05-16,portal_mar_report
 2901-4th-st-212,2024-09-01,362300,2018-05-16,portal_mar_report
 2901-4th-st-212,2026-06-07,368300,2018-05-16,mar_tool
 2901-4th-st-212,2026-10-01,375300,2018-05-16,mar_tool
+2901-4th-st-212,2027-01-01,445000,2026-08-15,mar_tool
 2901-4th-st-213,2021-09-01,341000,2018-05-01,portal_mar_report
 2901-4th-st-213,2023-07-19,348000,2018-05-01,mar_tool
 2901-4th-st-213,2023-09-01,354700,2018-05-01,portal_mar_report
@@ -200425,6 +200556,7 @@ unit_id,observed_at,mar_amount_cents,tenancy_date,source
 2921-arizona-ave-5,2024-09-01,350000,2024-07-19,portal_mar_report
 2921-arizona-ave-5,2026-06-07,356000,2024-07-19,mar_tool
 2921-arizona-ave-5,2026-10-01,363000,2024-07-19,mar_tool
+2921-arizona-ave-5,2027-01-01,337000,2026-05-20,mar_tool
 2921-arizona-ave-6,2012-09-01,204700,2002-09-13,portal_mar_report
 2921-arizona-ave-6,2013-09-01,206700,2002-09-13,portal_mar_report
 2921-arizona-ave-6,2014-09-01,208100,2002-09-13,portal_mar_report
@@ -200854,6 +200986,7 @@ unit_id,observed_at,mar_amount_cents,tenancy_date,source
 2924-exposition-blvd-1,2024-09-01,155300,2019-09-01,portal_mar_report
 2924-exposition-blvd-1,2026-06-07,158900,2019-09-01,mar_tool
 2924-exposition-blvd-1,2026-10-01,163000,2019-09-01,mar_tool
+2924-exposition-blvd-1,2027-01-01,0,2019-09-01,mar_tool
 2924-exposition-blvd-2,2012-09-01,67800,,portal_mar_report
 2924-exposition-blvd-2,2013-09-01,68500,,portal_mar_report
 2924-exposition-blvd-2,2014-09-01,69000,,portal_mar_report
@@ -201109,6 +201242,7 @@ unit_id,observed_at,mar_amount_cents,tenancy_date,source
 2925-4th-st-6,2023-09-01,231100,2018-04-16,portal_mar_report
 2925-4th-st-6,2026-06-07,240000,2024-11-01,mar_tool
 2925-4th-st-6,2026-10-01,246200,2024-11-01,mar_tool
+2925-4th-st-6,2027-01-01,260000,2026-12-04,mar_tool
 2925-4th-st-7,2012-09-01,150000,2011-10-08,portal_mar_report
 2925-4th-st-7,2013-09-01,151500,2011-10-08,portal_mar_report
 2925-4th-st-7,2014-09-01,152700,2011-10-08,portal_mar_report
@@ -202608,6 +202742,7 @@ unit_id,observed_at,mar_amount_cents,tenancy_date,source
 2954-exposition-blvd-1,2024-09-01,252400,2018-03-10,portal_mar_report
 2954-exposition-blvd-1,2026-06-07,258200,2018-03-10,mar_tool
 2954-exposition-blvd-1,2026-10-01,264900,2018-03-10,mar_tool
+2954-exposition-blvd-1,2027-01-01,290000,2026-10-01,mar_tool
 2954-exposition-blvd-2,2013-09-01,140000,2013-06-15,portal_mar_report
 2954-exposition-blvd-2,2014-09-01,141100,2013-06-15,portal_mar_report
 2954-exposition-blvd-2,2015-09-01,210000,2015-04-15,portal_mar_report
@@ -202713,6 +202848,7 @@ unit_id,observed_at,mar_amount_cents,tenancy_date,source
 3-vicente-ter-103,2024-09-01,67500,,portal_mar_report
 3-vicente-ter-103,2026-06-07,69100,,mar_tool
 3-vicente-ter-103,2026-10-01,70900,,mar_tool
+3-vicente-ter-103,2027-01-01,144800,2026-11-09,mar_tool
 3-vicente-ter-104,2012-09-01,64400,2006-05-01,portal_mar_report
 3-vicente-ter-104,2013-09-01,65000,2006-05-01,portal_mar_report
 3-vicente-ter-104,2014-09-01,65500,2006-05-01,portal_mar_report
@@ -203392,6 +203528,7 @@ unit_id,observed_at,mar_amount_cents,tenancy_date,source
 300-california-ave-35,2024-09-01,148400,2005-12-01,portal_mar_report
 300-california-ave-35,2026-06-07,151800,2005-12-01,mar_tool
 300-california-ave-35,2026-10-01,155700,2005-12-01,mar_tool
+300-california-ave-35,2027-01-01,235000,2026-11-15,mar_tool
 300-california-ave-4,2012-09-01,138600,2006-11-01,portal_mar_report
 300-california-ave-4,2013-09-01,140000,2006-11-01,portal_mar_report
 300-california-ave-4,2014-09-01,141100,2006-11-01,portal_mar_report
@@ -204290,6 +204427,7 @@ unit_id,observed_at,mar_amount_cents,tenancy_date,source
 3009-arizona-ave-5,2023-11-19,229500,2023-11-19,portal_mar_report
 3009-arizona-ave-5,2026-06-07,235000,2025-04-01,mar_tool
 3009-arizona-ave-5,2026-10-01,241100,2025-04-01,mar_tool
+3009-arizona-ave-5,2027-01-01,229500,2026-11-27,mar_tool
 3009-arizona-ave-6,2023-07-19,210400,2015-10-16,mar_tool
 3009-arizona-ave-6,2023-09-01,216300,2015-10-16,portal_mar_report
 3009-arizona-ave-6,2026-06-07,229500,2025-03-01,mar_tool
@@ -204623,6 +204761,7 @@ unit_id,observed_at,mar_amount_cents,tenancy_date,source
 301-ocean-ave-b114,2023-07-19,360000,2022-11-04,mar_tool
 301-ocean-ave-b114,2023-12-21,280000,2023-12-21,portal_mar_report
 301-ocean-ave-b114,2026-06-07,299500,2025-09-01,mar_tool
+301-ocean-ave-b114,2027-01-01,299500,2026-10-24,mar_tool
 301-ocean-ave-b212,2023-07-19,1300000,2023-02-25,mar_tool
 301-ocean-ave-b212,2024-09-01,1307600,2023-02-25,portal_mar_report
 301-ocean-ave-b212,2026-06-07,1313600,2023-02-25,mar_tool
@@ -204649,6 +204788,7 @@ unit_id,observed_at,mar_amount_cents,tenancy_date,source
 301-ocean-ave-b217,2024-09-01,1088400,2019-06-01,portal_mar_report
 301-ocean-ave-b217,2026-06-07,1100000,2025-08-01,mar_tool
 301-ocean-ave-b217,2026-10-01,1107000,2025-08-01,mar_tool
+301-ocean-ave-b217,2027-01-01,1100000,2026-10-23,mar_tool
 301-ocean-ave-b218,2022-09-01,1164100,2019-04-01,portal_mar_report
 301-ocean-ave-b218,2023-07-19,953900,2022-09-01,mar_tool
 301-ocean-ave-b218,2026-06-07,967500,2022-09-01,mar_tool
@@ -205592,6 +205732,7 @@ unit_id,observed_at,mar_amount_cents,tenancy_date,source
 302-arizona-ave-23,2024-09-01,245700,2017-04-24,portal_mar_report
 302-arizona-ave-23,2026-06-07,251400,2017-04-24,mar_tool
 302-arizona-ave-23,2026-10-01,257900,2017-04-24,mar_tool
+302-arizona-ave-23,2027-01-01,246200,2025-08-20,mar_tool
 302-arizona-ave-24,2021-09-01,219700,2020-05-29,portal_mar_report
 302-arizona-ave-24,2023-07-19,226300,2020-05-29,mar_tool
 302-arizona-ave-24,2023-09-01,232600,2020-05-29,portal_mar_report
@@ -205649,6 +205790,7 @@ unit_id,observed_at,mar_amount_cents,tenancy_date,source
 302-arizona-ave-31,2024-09-01,245200,2019-03-09,portal_mar_report
 302-arizona-ave-31,2026-06-07,250800,2019-03-09,mar_tool
 302-arizona-ave-31,2026-10-01,257300,2019-03-09,mar_tool
+302-arizona-ave-31,2027-01-01,239500,2025-10-11,mar_tool
 302-arizona-ave-32,2023-07-19,313500,2021-12-08,mar_tool
 302-arizona-ave-32,2023-09-01,306200,2022-01-10,portal_mar_report
 302-arizona-ave-32,2024-09-01,313800,2022-01-10,portal_mar_report
@@ -207225,6 +207367,7 @@ unit_id,observed_at,mar_amount_cents,tenancy_date,source
 307-montana-ave-103,2024-09-01,449500,2024-08-31,portal_mar_report
 307-montana-ave-103,2026-06-07,455500,2024-08-31,mar_tool
 307-montana-ave-103,2026-10-01,462500,2024-08-31,mar_tool
+307-montana-ave-103,2027-01-01,439500,2026-03-01,mar_tool
 307-montana-ave-104,2012-09-01,105200,,portal_mar_report
 307-montana-ave-104,2013-09-01,106300,,portal_mar_report
 307-montana-ave-104,2014-09-01,107200,,portal_mar_report
@@ -213493,6 +213636,7 @@ unit_id,observed_at,mar_amount_cents,tenancy_date,source
 3412-pearl-st,2023-09-15,299500,2023-09-15,portal_mar_report
 3412-pearl-st,2026-06-07,305500,2023-09-15,mar_tool
 3412-pearl-st,2026-10-01,312500,2023-09-15,mar_tool
+3412-pearl-st,2027-01-01,279500,2026-01-01,mar_tool
 3414-pearl-st,2021-09-01,213400,2005-08-01,portal_mar_report
 3414-pearl-st,2023-07-19,219800,2005-08-01,mar_tool
 3414-pearl-st,2023-09-01,226000,2005-08-01,portal_mar_report
@@ -216907,6 +217051,7 @@ unit_id,observed_at,mar_amount_cents,tenancy_date,source
 421-san-vicente-blvd-c,2024-09-01,370000,2023-10-30,portal_mar_report
 421-san-vicente-blvd-c,2026-06-07,376000,2023-10-30,mar_tool
 421-san-vicente-blvd-c,2026-10-01,383000,2023-10-30,mar_tool
+421-san-vicente-blvd-c,2027-01-01,382000,2025-01-31,mar_tool
 421-san-vicente-blvd-d,2021-09-01,97600,,portal_mar_report
 421-san-vicente-blvd-d,2023-07-19,100500,,mar_tool
 421-san-vicente-blvd-d,2024-09-01,106400,,portal_mar_report
@@ -220887,6 +221032,7 @@ unit_id,observed_at,mar_amount_cents,tenancy_date,source
 507-california-ave-207,2024-03-30,335000,2024-03-30,portal_mar_report
 507-california-ave-207,2026-06-07,341000,2024-03-30,mar_tool
 507-california-ave-207,2026-10-01,348000,2024-03-30,mar_tool
+507-california-ave-207,2027-01-01,330000,2026-10-24,mar_tool
 507-california-ave-208,2021-09-01,162100,2005-09-01,portal_mar_report
 507-california-ave-208,2023-07-19,167000,2005-09-01,mar_tool
 507-california-ave-208,2023-09-01,171700,2005-09-01,portal_mar_report
@@ -222253,6 +222399,7 @@ unit_id,observed_at,mar_amount_cents,tenancy_date,source
 512-hill-st-6,2024-09-01,225400,2005-10-22,portal_mar_report
 512-hill-st-6,2026-06-07,230600,2005-10-22,mar_tool
 512-hill-st-6,2026-10-01,236600,2005-10-22,mar_tool
+512-hill-st-6,2027-01-01,370000,2026-11-01,mar_tool
 512-montana-ave,2023-07-19,175500,,mar_tool
 512-montana-ave,2026-06-07,190100,,mar_tool
 512-montana-ave,2026-10-01,195000,,mar_tool
@@ -223145,6 +223292,7 @@ unit_id,observed_at,mar_amount_cents,tenancy_date,source
 519-hill-st-6,2023-11-25,249500,2023-11-25,portal_mar_report
 519-hill-st-6,2026-06-07,255200,2023-11-25,mar_tool
 519-hill-st-6,2026-10-01,261800,2023-11-25,mar_tool
+519-hill-st-6,2027-01-01,259500,2026-10-19,mar_tool
 519-hill-st-7,2012-09-01,103500,1999-01-08,portal_mar_report
 519-hill-st-7,2014-04-18,179500,2014-04-18,portal_mar_report
 519-hill-st-7,2015-09-01,180200,2014-04-18,portal_mar_report
@@ -224274,6 +224422,7 @@ unit_id,observed_at,mar_amount_cents,tenancy_date,source
 524-raymond-ave-2,2024-02-17,239500,2024-02-17,portal_mar_report
 524-raymond-ave-2,2026-06-07,245000,2024-02-17,mar_tool
 524-raymond-ave-2,2026-10-01,251400,2024-02-17,mar_tool
+524-raymond-ave-2,2027-01-01,239500,2026-12-05,mar_tool
 524-raymond-ave-20,2012-09-01,227500,2012-09-01,portal_mar_report
 524-raymond-ave-20,2014-09-01,228900,2012-09-01,portal_mar_report
 524-raymond-ave-20,2015-09-01,229600,2012-09-01,portal_mar_report
@@ -227081,6 +227230,7 @@ unit_id,observed_at,mar_amount_cents,tenancy_date,source
 605-san-vicente-blvd-309,2026-06-07,274800,2017-04-16,mar_tool
 605-san-vicente-blvd-309,2026-10-01,281800,2017-04-16,mar_tool
 605-san-vicente-blvd-309,2026-12-02,0,2017-04-16,mar_tool
+605-san-vicente-blvd-309,2027-01-01,251300,2017-04-16,mar_tool
 605-san-vicente-blvd-310,2021-09-01,295700,2000-08-01,portal_mar_report
 605-san-vicente-blvd-310,2023-07-19,302700,2000-08-01,mar_tool
 605-san-vicente-blvd-310,2023-09-01,309400,2000-08-01,portal_mar_report
@@ -227485,6 +227635,7 @@ unit_id,observed_at,mar_amount_cents,tenancy_date,source
 608-san-vicente-blvd-4,2023-09-01,257500,2023-09-01,portal_mar_report
 608-san-vicente-blvd-4,2026-06-07,275000,2025-05-15,mar_tool
 608-san-vicente-blvd-4,2026-10-01,282000,2025-05-15,mar_tool
+608-san-vicente-blvd-4,2027-01-01,279500,2026-11-20,mar_tool
 608-san-vicente-blvd-5,2021-09-01,77600,,portal_mar_report
 608-san-vicente-blvd-5,2023-07-19,79900,,mar_tool
 608-san-vicente-blvd-5,2023-09-01,82100,,portal_mar_report
@@ -227627,6 +227778,7 @@ unit_id,observed_at,mar_amount_cents,tenancy_date,source
 609-montana-ave-3,2024-09-01,250300,2020-12-01,portal_mar_report
 609-montana-ave-3,2026-06-07,256100,2020-12-01,mar_tool
 609-montana-ave-3,2026-10-01,262800,2020-12-01,mar_tool
+609-montana-ave-3,2027-01-01,259500,2025-09-01,mar_tool
 609-montana-ave-4,2023-07-19,242000,2021-08-01,mar_tool
 609-montana-ave-4,2023-09-01,248700,2021-08-01,portal_mar_report
 609-montana-ave-4,2024-09-01,262500,2024-08-01,portal_mar_report
@@ -227962,6 +228114,7 @@ unit_id,observed_at,mar_amount_cents,tenancy_date,source
 612-pico-blvd-4,2023-07-19,118300,1999-11-01,mar_tool
 612-pico-blvd-4,2026-06-07,128100,1999-11-01,mar_tool
 612-pico-blvd-4,2026-10-01,131400,1999-11-01,mar_tool
+612-pico-blvd-4,2027-01-01,199500,2026-11-15,mar_tool
 612-pico-blvd-5,2012-09-01,109500,2012-01-03,portal_mar_report
 612-pico-blvd-5,2013-09-01,129500,2013-06-11,portal_mar_report
 612-pico-blvd-5,2015-01-30,139500,2015-01-30,portal_mar_report
@@ -228969,6 +229122,7 @@ unit_id,observed_at,mar_amount_cents,tenancy_date,source
 621-san-vicente-blvd-301,2023-07-19,153100,,mar_tool
 621-san-vicente-blvd-301,2023-09-15,500000,2023-09-15,portal_mar_report
 621-san-vicente-blvd-301,2026-06-07,499900,2025-09-06,mar_tool
+621-san-vicente-blvd-301,2027-01-01,500000,2026-11-17,mar_tool
 621-san-vicente-blvd-302,2021-09-01,321000,2018-04-01,portal_mar_report
 621-san-vicente-blvd-302,2023-07-19,328000,2018-04-01,mar_tool
 621-san-vicente-blvd-302,2023-09-01,334700,2018-04-01,portal_mar_report
@@ -229995,6 +230149,7 @@ unit_id,observed_at,mar_amount_cents,tenancy_date,source
 629-idaho-ave-23,2024-09-01,489500,2024-02-22,portal_mar_report
 629-idaho-ave-23,2026-06-07,495500,2024-02-22,mar_tool
 629-idaho-ave-23,2026-10-01,502500,2024-02-22,mar_tool
+629-idaho-ave-23,2027-01-01,479500,2026-03-01,mar_tool
 629-idaho-ave-3,2016-09-01,199500,2008-02-15,portal_mar_report
 629-idaho-ave-3,2017-09-01,203500,2008-02-15,portal_mar_report
 629-idaho-ave-3,2018-09-01,209400,2008-02-15,portal_mar_report
@@ -230468,6 +230623,7 @@ unit_id,observed_at,mar_amount_cents,tenancy_date,source
 631-navy-st-a,2024-09-01,228700,2016-02-01,portal_mar_report
 631-navy-st-a,2026-06-07,234000,2016-02-01,mar_tool
 631-navy-st-a,2026-10-01,240100,2016-02-01,mar_tool
+631-navy-st-a,2027-01-01,299500,2025-12-20,mar_tool
 631-navy-st-b,2012-09-01,157200,2010-03-08,portal_mar_report
 631-navy-st-b,2013-12-15,187500,2013-12-15,portal_mar_report
 631-navy-st-b,2016-09-01,200000,2015-01-01,portal_mar_report
@@ -232272,15 +232428,19 @@ unit_id,observed_at,mar_amount_cents,tenancy_date,source
 646-ocean-park-blvd-a,2021-09-01,259500,2021-08-28,portal_mar_report
 646-ocean-park-blvd-a,2023-07-19,266500,2021-08-28,mar_tool
 646-ocean-park-blvd-a,2026-06-07,280800,2021-08-28,mar_tool
+646-ocean-park-blvd-a,2027-01-01,286800,2021-08-28,mar_tool
 646-ocean-park-blvd-b,2021-09-01,120700,,portal_mar_report
 646-ocean-park-blvd-b,2023-07-19,124300,,mar_tool
 646-ocean-park-blvd-b,2026-06-07,131600,,mar_tool
+646-ocean-park-blvd-b,2027-01-01,134600,,mar_tool
 646-ocean-park-blvd-c,2021-09-15,199500,2021-09-15,portal_mar_report
 646-ocean-park-blvd-c,2023-07-19,209500,2023-01-20,mar_tool
 646-ocean-park-blvd-c,2026-06-07,215800,2023-01-20,mar_tool
+646-ocean-park-blvd-c,2027-01-01,220800,2023-01-20,mar_tool
 646-ocean-park-blvd-d,2021-09-01,190800,2019-07-01,portal_mar_report
 646-ocean-park-blvd-d,2023-07-19,219500,2023-04-24,mar_tool
 646-ocean-park-blvd-d,2026-06-07,226100,2023-04-24,mar_tool
+646-ocean-park-blvd-d,2027-01-01,231300,2023-04-24,mar_tool
 646-ozone-st,2012-09-01,88700,2002-02-01,portal_mar_report
 646-ozone-st,2013-09-01,89600,2002-02-01,portal_mar_report
 646-ozone-st,2014-09-01,90300,2002-02-01,portal_mar_report
@@ -232439,9 +232599,11 @@ unit_id,observed_at,mar_amount_cents,tenancy_date,source
 648-ocean-park-blvd,2021-09-01,105400,,portal_mar_report
 648-ocean-park-blvd,2023-07-19,108600,,mar_tool
 648-ocean-park-blvd,2026-06-07,114900,,mar_tool
+648-ocean-park-blvd,2027-01-01,117500,,mar_tool
 648-ocean-park-blvd-a,2021-09-01,83600,,portal_mar_report
 648-ocean-park-blvd-a,2023-07-19,86100,,mar_tool
 648-ocean-park-blvd-a,2026-06-07,91200,,mar_tool
+648-ocean-park-blvd-a,2027-01-01,93300,,mar_tool
 648-ozone-st,2012-09-01,81900,,portal_mar_report
 648-ozone-st,2013-09-01,82700,,portal_mar_report
 648-ozone-st,2014-09-01,83400,,portal_mar_report
@@ -234055,6 +234217,7 @@ unit_id,observed_at,mar_amount_cents,tenancy_date,source
 707-idaho-ave-210,2023-09-01,320000,2023-08-01,portal_mar_report
 707-idaho-ave-210,2026-06-07,333600,2023-08-01,mar_tool
 707-idaho-ave-210,2026-10-01,340600,2023-08-01,mar_tool
+707-idaho-ave-210,2027-01-01,301000,2026-07-01,mar_tool
 707-idaho-ave-211,2021-05-15,280000,2021-05-15,portal_mar_report
 707-idaho-ave-211,2023-07-19,287000,2021-05-15,mar_tool
 707-idaho-ave-211,2026-06-07,309500,2025-07-06,mar_tool
@@ -234165,6 +234328,7 @@ unit_id,observed_at,mar_amount_cents,tenancy_date,source
 707-pine-st-1,2024-09-01,249800,2009-07-08,portal_mar_report
 707-pine-st-1,2026-06-07,255500,2009-07-08,mar_tool
 707-pine-st-1,2026-10-01,262100,2009-07-08,mar_tool
+707-pine-st-1,2027-01-01,419000,2026-05-15,mar_tool
 707-pine-st-2,2012-09-01,126800,2001-10-01,portal_mar_report
 707-pine-st-2,2013-09-01,128100,2001-10-01,portal_mar_report
 707-pine-st-2,2014-09-01,129100,2001-10-01,portal_mar_report
@@ -237320,6 +237484,7 @@ unit_id,observed_at,mar_amount_cents,tenancy_date,source
 726-idaho-ave-306,2024-09-01,395500,2014-07-14,portal_mar_report
 726-idaho-ave-306,2026-06-07,401500,2014-07-14,mar_tool
 726-idaho-ave-306,2026-10-01,218300,2025-06-01,mar_tool
+726-idaho-ave-306,2027-01-01,213700,2025-06-01,mar_tool
 726-pier-ave,2021-09-01,189500,2001-03-01,portal_mar_report
 726-pier-ave,2023-07-19,195200,2001-03-01,mar_tool
 726-pier-ave,2023-09-01,200700,2001-03-01,portal_mar_report
@@ -237556,6 +237721,7 @@ unit_id,observed_at,mar_amount_cents,tenancy_date,source
 728-euclid-st-b,2023-09-01,276200,2021-02-01,portal_mar_report
 728-euclid-st-b,2026-06-07,289800,2021-02-01,mar_tool
 728-euclid-st-b,2026-10-01,296800,2021-02-01,mar_tool
+728-euclid-st-b,2027-01-01,360000,2026-08-13,mar_tool
 728-euclid-st-c,2020-09-01,109300,,portal_mar_report
 728-euclid-st-c,2021-09-01,262500,2021-03-01,portal_mar_report
 728-euclid-st-c,2023-07-19,269500,2021-03-01,mar_tool
@@ -237563,6 +237729,7 @@ unit_id,observed_at,mar_amount_cents,tenancy_date,source
 728-euclid-st-c,2024-09-01,283800,2021-03-01,portal_mar_report
 728-euclid-st-c,2026-06-07,289800,2021-03-01,mar_tool
 728-euclid-st-c,2026-10-01,296800,2021-03-01,mar_tool
+728-euclid-st-c,2027-01-01,350000,2026-10-01,mar_tool
 728-euclid-st-d,2020-09-01,93700,,portal_mar_report
 728-euclid-st-d,2023-07-19,326500,2021-02-01,mar_tool
 728-euclid-st-d,2026-06-07,334500,2025-08-01,mar_tool
@@ -238347,6 +238514,7 @@ unit_id,observed_at,mar_amount_cents,tenancy_date,source
 744-pier-ave-4,2024-09-01,253600,2022-05-06,portal_mar_report
 744-pier-ave-4,2026-06-07,259400,2022-05-06,mar_tool
 744-pier-ave-4,2026-10-01,266100,2022-05-06,mar_tool
+744-pier-ave-4,2027-01-01,249500,2026-05-22,mar_tool
 744-pier-ave-5,2021-09-01,156500,2015-06-21,portal_mar_report
 744-pier-ave-5,2023-07-19,161200,2015-06-21,mar_tool
 744-pier-ave-5,2023-09-01,165700,2015-06-21,portal_mar_report
@@ -238892,6 +239060,7 @@ unit_id,observed_at,mar_amount_cents,tenancy_date,source
 801-2nd-st-102,2023-09-01,125400,,portal_mar_report
 801-2nd-st-102,2026-06-07,320000,2024-11-01,mar_tool
 801-2nd-st-102,2026-10-01,327000,2024-11-01,mar_tool
+801-2nd-st-102,2027-01-01,362000,2026-06-24,mar_tool
 801-2nd-st-103,2023-07-19,315900,2012-06-11,mar_tool
 801-2nd-st-103,2023-09-01,322600,2012-06-11,portal_mar_report
 801-2nd-st-103,2024-09-01,330200,2012-06-11,portal_mar_report
@@ -238912,11 +239081,13 @@ unit_id,observed_at,mar_amount_cents,tenancy_date,source
 801-2nd-st-203,2024-09-01,282300,2021-03-25,portal_mar_report
 801-2nd-st-203,2026-06-07,288300,2021-03-25,mar_tool
 801-2nd-st-203,2026-10-01,295300,2021-03-25,mar_tool
+801-2nd-st-203,2027-01-01,399500,2026-07-06,mar_tool
 801-2nd-st-204,2023-07-19,262000,2021-03-12,mar_tool
 801-2nd-st-204,2023-09-01,268700,2021-03-12,portal_mar_report
 801-2nd-st-204,2024-09-01,276300,2021-03-12,portal_mar_report
 801-2nd-st-204,2026-06-07,282300,2021-03-12,mar_tool
 801-2nd-st-204,2026-10-01,289300,2021-03-12,mar_tool
+801-2nd-st-204,2027-01-01,352000,2026-09-02,mar_tool
 801-2nd-st-205,2023-07-19,385500,2022-04-02,mar_tool
 801-2nd-st-205,2023-09-01,392200,2022-04-02,portal_mar_report
 801-2nd-st-205,2024-09-01,399800,2022-04-02,portal_mar_report
@@ -238926,11 +239097,13 @@ unit_id,observed_at,mar_amount_cents,tenancy_date,source
 801-2nd-st-206,2024-09-01,513800,2022-04-19,portal_mar_report
 801-2nd-st-206,2026-06-07,519800,2022-04-19,mar_tool
 801-2nd-st-206,2026-10-01,526800,2022-04-19,mar_tool
+801-2nd-st-206,2027-01-01,509500,2026-06-06,mar_tool
 801-2nd-st-207,2023-07-19,285300,2010-09-01,mar_tool
 801-2nd-st-207,2023-09-01,292000,2010-09-01,portal_mar_report
 801-2nd-st-207,2024-09-01,299600,2010-09-01,portal_mar_report
 801-2nd-st-207,2026-06-07,305600,2010-09-01,mar_tool
 801-2nd-st-207,2026-10-01,312600,2010-09-01,mar_tool
+801-2nd-st-207,2027-01-01,377000,2026-08-19,mar_tool
 801-2nd-st-208,2023-07-19,301400,2013-02-15,mar_tool
 801-2nd-st-208,2023-09-01,308100,2013-02-15,portal_mar_report
 801-2nd-st-208,2024-09-01,315700,2013-02-15,portal_mar_report
@@ -238941,6 +239114,7 @@ unit_id,observed_at,mar_amount_cents,tenancy_date,source
 801-2nd-st-209,2024-09-01,384800,2022-05-22,portal_mar_report
 801-2nd-st-209,2026-06-07,390800,2022-05-22,mar_tool
 801-2nd-st-209,2026-10-01,397800,2022-05-22,mar_tool
+801-2nd-st-209,2027-01-01,380000,2026-05-20,mar_tool
 801-2nd-st-210,2023-07-19,154200,,mar_tool
 801-2nd-st-210,2023-09-01,158500,,portal_mar_report
 801-2nd-st-210,2024-09-01,163300,,portal_mar_report
@@ -238951,16 +239125,19 @@ unit_id,observed_at,mar_amount_cents,tenancy_date,source
 801-2nd-st-211,2024-09-01,318400,2019-05-10,portal_mar_report
 801-2nd-st-211,2026-06-07,394500,2024-12-19,mar_tool
 801-2nd-st-211,2026-10-01,401500,2024-12-19,mar_tool
+801-2nd-st-211,2027-01-01,366300,2026-03-25,mar_tool
 801-2nd-st-212,2023-07-19,227400,2020-12-18,mar_tool
 801-2nd-st-212,2023-09-01,233800,2020-12-18,portal_mar_report
 801-2nd-st-212,2024-09-01,240800,2020-12-18,portal_mar_report
 801-2nd-st-212,2026-06-07,246300,2020-12-18,mar_tool
 801-2nd-st-212,2026-10-01,363200,2025-01-31,mar_tool
+801-2nd-st-212,2027-01-01,339500,2026-10-23,mar_tool
 801-2nd-st-213,2023-07-19,281600,2020-09-04,mar_tool
 801-2nd-st-213,2023-09-01,288300,2020-09-04,portal_mar_report
 801-2nd-st-213,2024-09-01,449900,2024-07-01,portal_mar_report
 801-2nd-st-213,2026-06-07,455900,2024-07-01,mar_tool
 801-2nd-st-213,2026-10-01,462900,2024-07-01,mar_tool
+801-2nd-st-213,2027-01-01,400800,2026-08-21,mar_tool
 801-2nd-st-214,2023-07-19,259100,2021-04-02,mar_tool
 801-2nd-st-214,2023-09-01,265800,2021-04-02,portal_mar_report
 801-2nd-st-214,2024-09-01,273400,2021-04-02,portal_mar_report
@@ -238986,16 +239163,19 @@ unit_id,observed_at,mar_amount_cents,tenancy_date,source
 801-2nd-st-303,2024-09-01,332200,2021-06-19,portal_mar_report
 801-2nd-st-303,2026-06-07,338200,2021-06-19,mar_tool
 801-2nd-st-303,2026-10-01,345200,2021-06-19,mar_tool
+801-2nd-st-303,2027-01-01,368300,2026-07-20,mar_tool
 801-2nd-st-304,2023-07-19,271400,2021-04-17,mar_tool
 801-2nd-st-304,2023-09-01,278100,2021-04-17,portal_mar_report
 801-2nd-st-304,2024-09-01,285700,2021-04-17,portal_mar_report
 801-2nd-st-304,2026-06-07,291700,2021-04-17,mar_tool
 801-2nd-st-304,2026-10-01,298700,2021-04-17,mar_tool
+801-2nd-st-304,2027-01-01,358300,2026-08-10,mar_tool
 801-2nd-st-305,2023-07-19,290100,2021-03-24,mar_tool
 801-2nd-st-305,2023-09-01,296800,2021-03-24,portal_mar_report
 801-2nd-st-305,2024-09-01,304400,2021-03-24,portal_mar_report
 801-2nd-st-305,2026-06-07,310400,2021-03-24,mar_tool
 801-2nd-st-305,2026-10-01,317400,2021-03-24,mar_tool
+801-2nd-st-305,2027-01-01,364500,2026-07-01,mar_tool
 801-2nd-st-306,2023-07-19,499500,2022-04-03,mar_tool
 801-2nd-st-306,2023-09-01,506200,2022-04-03,portal_mar_report
 801-2nd-st-306,2024-09-01,513800,2022-04-03,portal_mar_report
@@ -239035,6 +239215,7 @@ unit_id,observed_at,mar_amount_cents,tenancy_date,source
 801-2nd-st-313,2024-09-01,389800,2022-04-17,portal_mar_report
 801-2nd-st-313,2026-06-07,395800,2022-04-17,mar_tool
 801-2nd-st-313,2026-10-01,402800,2022-04-17,mar_tool
+801-2nd-st-313,2027-01-01,354500,2026-07-31,mar_tool
 801-2nd-st-314,2023-07-19,370000,2022-01-03,mar_tool
 801-2nd-st-314,2023-09-01,376700,2022-01-03,portal_mar_report
 801-2nd-st-314,2024-09-01,387500,2024-08-05,portal_mar_report
@@ -239045,6 +239226,7 @@ unit_id,observed_at,mar_amount_cents,tenancy_date,source
 801-2nd-st-315,2024-09-01,291300,2020-12-31,portal_mar_report
 801-2nd-st-315,2026-06-07,297300,2020-12-31,mar_tool
 801-2nd-st-315,2026-10-01,304300,2020-12-31,mar_tool
+801-2nd-st-315,2027-01-01,364500,2026-07-14,mar_tool
 801-2nd-st-401,2023-07-19,299800,2020-09-01,mar_tool
 801-2nd-st-401,2023-09-01,306500,2020-09-01,portal_mar_report
 801-2nd-st-401,2024-09-01,314100,2020-09-01,portal_mar_report
@@ -239073,6 +239255,7 @@ unit_id,observed_at,mar_amount_cents,tenancy_date,source
 801-2nd-st-407,2023-07-19,363500,2018-06-01,mar_tool
 801-2nd-st-407,2026-06-07,383800,2018-06-01,mar_tool
 801-2nd-st-407,2026-10-01,390800,2018-06-01,mar_tool
+801-2nd-st-407,2027-01-01,355800,2026-07-25,mar_tool
 801-2nd-st-408,2023-07-19,322600,2014-02-27,mar_tool
 801-2nd-st-408,2026-06-07,436000,2024-05-01,mar_tool
 801-2nd-st-408,2026-10-01,443000,2024-05-01,mar_tool
@@ -239085,6 +239268,7 @@ unit_id,observed_at,mar_amount_cents,tenancy_date,source
 801-2nd-st-411,2023-07-19,298700,2021-03-13,mar_tool
 801-2nd-st-411,2026-06-07,319000,2021-03-13,mar_tool
 801-2nd-st-411,2026-10-01,326000,2021-03-13,mar_tool
+801-2nd-st-411,2027-01-01,354500,2026-06-26,mar_tool
 801-2nd-st-412,2023-07-19,346600,2019-04-06,mar_tool
 801-2nd-st-412,2026-06-07,366900,2019-04-06,mar_tool
 801-2nd-st-412,2026-10-01,427800,2025-01-17,mar_tool
@@ -241993,6 +242177,7 @@ unit_id,observed_at,mar_amount_cents,tenancy_date,source
 812-21st-st-a,2023-07-19,380900,2020-06-01,mar_tool
 812-21st-st-a,2026-06-07,401200,2020-06-01,mar_tool
 812-21st-st-a,2026-10-01,408200,2020-06-01,mar_tool
+812-21st-st-a,2027-01-01,403300,2026-07-16,mar_tool
 812-21st-st-b,2023-07-19,197300,2009-11-15,mar_tool
 812-21st-st-b,2026-06-07,213700,2009-11-15,mar_tool
 812-21st-st-b,2026-10-01,219300,2009-11-15,mar_tool
@@ -243433,6 +243618,7 @@ unit_id,observed_at,mar_amount_cents,tenancy_date,source
 817-14th-st-a,2024-09-01,467600,2023-06-01,portal_mar_report
 817-14th-st-a,2026-06-07,473600,2023-06-01,mar_tool
 817-14th-st-a,2026-10-01,480600,2023-06-01,mar_tool
+817-14th-st-a,2027-01-01,480000,2026-01-10,mar_tool
 817-14th-st-b,2012-09-01,256300,1999-12-15,portal_mar_report
 817-14th-st-b,2014-09-01,230000,,portal_mar_report
 817-14th-st-b,2015-09-01,267500,,portal_mar_report
@@ -243452,6 +243638,7 @@ unit_id,observed_at,mar_amount_cents,tenancy_date,source
 817-14th-st-c,2023-10-01,365000,2023-10-01,portal_mar_report
 817-14th-st-c,2026-06-07,371000,2023-10-01,mar_tool
 817-14th-st-c,2026-10-01,378000,2023-10-01,mar_tool
+817-14th-st-c,2027-01-01,472000,2025-08-15,mar_tool
 817-14th-st-d,2015-09-01,275000,2015-04-07,portal_mar_report
 817-14th-st-d,2016-09-01,277500,2015-04-07,portal_mar_report
 817-14th-st-d,2017-09-01,270000,2017-04-17,portal_mar_report
@@ -243487,6 +243674,7 @@ unit_id,observed_at,mar_amount_cents,tenancy_date,source
 817-14th-st-f,2024-01-01,230000,2024-01-01,portal_mar_report
 817-14th-st-f,2026-06-07,235300,2024-01-01,mar_tool
 817-14th-st-f,2026-10-01,241400,2024-01-01,mar_tool
+817-14th-st-f,2027-01-01,236000,2025-03-01,mar_tool
 817-14th-st-g,2012-09-01,126900,2011-06-24,portal_mar_report
 817-14th-st-g,2013-09-01,128200,2011-06-24,portal_mar_report
 817-14th-st-g,2014-09-01,129200,2011-06-24,portal_mar_report
@@ -245202,6 +245390,7 @@ unit_id,observed_at,mar_amount_cents,tenancy_date,source
 818-12th-st-9,2024-09-01,270800,2021-01-19,portal_mar_report
 818-12th-st-9,2026-06-07,276800,2021-01-19,mar_tool
 818-12th-st-9,2026-10-01,283800,2021-01-19,mar_tool
+818-12th-st-9,2027-01-01,360000,2026-12-05,mar_tool
 818-17th-st-a,2023-07-19,485900,2020-06-18,mar_tool
 818-17th-st-a,2023-09-01,492600,2020-06-18,portal_mar_report
 818-17th-st-a,2026-06-07,533600,2022-09-15,mar_tool
@@ -245253,6 +245442,7 @@ unit_id,observed_at,mar_amount_cents,tenancy_date,source
 818-21st-st-c,2023-07-19,203300,2011-05-01,mar_tool
 818-21st-st-c,2026-06-07,220300,2011-05-01,mar_tool
 818-21st-st-c,2026-10-01,226000,2011-05-01,mar_tool
+818-21st-st-c,2027-01-01,334500,2026-11-16,mar_tool
 818-21st-st-d,2023-07-19,90300,,mar_tool
 818-21st-st-d,2026-06-07,97800,,mar_tool
 818-21st-st-d,2026-10-01,100300,,mar_tool
@@ -245274,6 +245464,7 @@ unit_id,observed_at,mar_amount_cents,tenancy_date,source
 818-2nd-st-c,2024-09-01,383800,2022-01-29,portal_mar_report
 818-2nd-st-c,2026-06-07,389800,2022-01-29,mar_tool
 818-2nd-st-c,2026-10-01,396800,2022-01-29,mar_tool
+818-2nd-st-c,2027-01-01,389500,2026-04-25,mar_tool
 818-2nd-st-d,2023-07-19,229500,2014-07-12,mar_tool
 818-2nd-st-d,2026-06-07,433600,2023-06-01,mar_tool
 818-2nd-st-d,2026-10-01,440600,2023-06-01,mar_tool
@@ -248371,6 +248562,7 @@ unit_id,observed_at,mar_amount_cents,tenancy_date,source
 824-10th-st-3,2024-09-01,267100,2012-07-17,portal_mar_report
 824-10th-st-3,2026-06-07,273100,2012-07-17,mar_tool
 824-10th-st-3,2026-10-01,280100,2012-07-17,mar_tool
+824-10th-st-3,2027-01-01,399500,2026-08-31,mar_tool
 824-10th-st-4,2012-09-01,117000,,portal_mar_report
 824-10th-st-4,2013-09-01,118200,,portal_mar_report
 824-10th-st-4,2014-09-01,119100,,portal_mar_report
@@ -252445,6 +252637,7 @@ unit_id,observed_at,mar_amount_cents,tenancy_date,source
 828-14th-st-1,2024-09-01,301300,2021-02-14,portal_mar_report
 828-14th-st-1,2026-06-07,345000,2025-07-01,mar_tool
 828-14th-st-1,2026-10-01,352000,2025-07-01,mar_tool
+828-14th-st-1,2027-01-01,345000,2026-12-01,mar_tool
 828-14th-st-2,2012-09-01,83300,,portal_mar_report
 828-14th-st-2,2013-09-01,84100,,portal_mar_report
 828-14th-st-2,2014-09-01,84800,,portal_mar_report
@@ -252500,6 +252693,7 @@ unit_id,observed_at,mar_amount_cents,tenancy_date,source
 828-14th-st-5,2024-09-01,340000,2024-07-22,portal_mar_report
 828-14th-st-5,2026-06-07,346000,2024-07-22,mar_tool
 828-14th-st-5,2026-10-01,355000,2026-01-07,mar_tool
+828-14th-st-5,2027-01-01,355000,2026-09-01,mar_tool
 828-14th-st-6,2012-09-01,105100,,portal_mar_report
 828-14th-st-6,2013-09-01,106200,,portal_mar_report
 828-14th-st-6,2014-09-01,107000,,portal_mar_report
@@ -252714,6 +252908,7 @@ unit_id,observed_at,mar_amount_cents,tenancy_date,source
 828-18th-st-4,2023-09-01,413200,2021-04-01,portal_mar_report
 828-18th-st-4,2026-06-07,499500,2024-12-10,mar_tool
 828-18th-st-4,2026-10-01,506500,2024-12-10,mar_tool
+828-18th-st-4,2027-01-01,499500,2026-06-23,mar_tool
 828-18th-st-5,2012-09-01,107400,,portal_mar_report
 828-18th-st-5,2013-09-01,108500,,portal_mar_report
 828-18th-st-5,2014-09-01,109400,,portal_mar_report
@@ -254896,6 +255091,7 @@ unit_id,observed_at,mar_amount_cents,tenancy_date,source
 832-11th-st-202,2023-09-01,363700,2021-03-01,portal_mar_report
 832-11th-st-202,2026-06-07,408400,2025-05-19,mar_tool
 832-11th-st-202,2026-10-01,415400,2025-05-19,mar_tool
+832-11th-st-202,2027-01-01,434500,2026-10-25,mar_tool
 832-11th-st-203,2012-09-01,245200,2006-12-07,portal_mar_report
 832-11th-st-203,2013-09-01,247700,2006-12-07,portal_mar_report
 832-11th-st-203,2014-09-01,249100,2006-12-07,portal_mar_report
@@ -257859,6 +258055,7 @@ unit_id,observed_at,mar_amount_cents,tenancy_date,source
 835-4th-st-207,2024-09-01,212100,2020-09-15,portal_mar_report
 835-4th-st-207,2026-06-07,215000,2025-07-18,mar_tool
 835-4th-st-207,2026-10-01,220600,2025-07-18,mar_tool
+835-4th-st-207,2027-01-01,215000,2026-06-27,mar_tool
 835-4th-st-208,2021-09-01,166500,,portal_mar_report
 835-4th-st-208,2023-07-19,171500,,mar_tool
 835-4th-st-208,2023-09-01,176300,,portal_mar_report
@@ -259987,6 +260184,7 @@ unit_id,observed_at,mar_amount_cents,tenancy_date,source
 838-lincoln-blvd-2,2024-09-01,107300,,portal_mar_report
 838-lincoln-blvd-2,2026-06-07,109800,,mar_tool
 838-lincoln-blvd-2,2026-10-01,112700,,mar_tool
+838-lincoln-blvd-2,2027-01-01,120300,,mar_tool
 838-lincoln-blvd-3,2023-07-19,181200,,mar_tool
 838-lincoln-blvd-3,2026-06-07,196300,,mar_tool
 838-lincoln-blvd-3,2026-10-01,382500,2026-05-01,mar_tool
@@ -262096,6 +262294,7 @@ unit_id,observed_at,mar_amount_cents,tenancy_date,source
 844-2nd-st-b,2024-09-01,156800,2010-01-01,portal_mar_report
 844-2nd-st-b,2026-06-07,160400,2010-01-01,mar_tool
 844-2nd-st-b,2026-10-01,164600,2010-01-01,mar_tool
+844-2nd-st-b,2027-01-01,229500,2026-10-06,mar_tool
 844-2nd-st-c,2021-12-01,269500,2021-12-01,portal_mar_report
 844-2nd-st-c,2023-07-19,289500,2023-02-01,mar_tool
 844-2nd-st-c,2026-06-07,289500,2024-12-01,mar_tool
@@ -265704,6 +265903,7 @@ unit_id,observed_at,mar_amount_cents,tenancy_date,source
 850-2nd-st-206,2024-09-01,320100,2021-06-19,portal_mar_report
 850-2nd-st-206,2026-06-07,369500,2025-04-01,mar_tool
 850-2nd-st-206,2026-10-01,376500,2025-04-01,mar_tool
+850-2nd-st-206,2027-01-01,350000,2026-05-01,mar_tool
 850-2nd-st-207,2023-07-19,418700,2020-06-13,mar_tool
 850-2nd-st-207,2023-09-01,425400,2020-06-13,portal_mar_report
 850-2nd-st-207,2026-06-07,431800,2023-10-30,mar_tool
@@ -265717,6 +265917,7 @@ unit_id,observed_at,mar_amount_cents,tenancy_date,source
 850-2nd-st-209,2024-09-01,368300,2017-04-29,portal_mar_report
 850-2nd-st-209,2026-06-07,374300,2017-04-29,mar_tool
 850-2nd-st-209,2026-10-01,381300,2017-04-29,mar_tool
+850-2nd-st-209,2027-01-01,360000,2026-04-10,mar_tool
 850-2nd-st-210,2023-07-19,335800,2021-11-08,mar_tool
 850-2nd-st-210,2023-09-01,348800,2023-08-19,portal_mar_report
 850-2nd-st-210,2024-09-01,356400,2023-08-19,portal_mar_report
@@ -266004,6 +266205,7 @@ unit_id,observed_at,mar_amount_cents,tenancy_date,source
 852-19th-st,2024-09-01,414300,2022-06-15,portal_mar_report
 852-19th-st,2026-06-07,420300,2022-06-15,mar_tool
 852-19th-st,2026-10-01,427300,2022-06-15,mar_tool
+852-19th-st,2027-01-01,450000,2026-07-01,mar_tool
 852-20th-st-1,2012-09-01,617800,2010-04-01,portal_mar_report
 852-20th-st-1,2013-09-01,685000,2012-09-07,portal_mar_report
 852-20th-st-1,2015-03-15,730000,2015-03-15,portal_mar_report
@@ -266588,6 +266790,7 @@ unit_id,observed_at,mar_amount_cents,tenancy_date,source
 854-19th-st,2024-09-01,330200,2012-07-01,portal_mar_report
 854-19th-st,2026-06-07,336200,2012-07-01,mar_tool
 854-19th-st,2026-10-01,343200,2012-07-01,mar_tool
+854-19th-st,2027-01-01,450000,2026-07-01,mar_tool
 854-19th-st-a,2021-09-01,309700,2014-08-01,portal_mar_report
 854-19th-st-a,2023-07-19,316700,2014-08-01,mar_tool
 854-19th-st-a,2023-09-01,323400,2014-08-01,portal_mar_report
@@ -267488,6 +267691,7 @@ unit_id,observed_at,mar_amount_cents,tenancy_date,source
 855-3rd-st-317,2023-07-19,257000,2008-04-12,mar_tool
 855-3rd-st-317,2026-06-07,277300,2008-04-12,mar_tool
 855-3rd-st-317,2026-10-01,284300,2008-04-12,mar_tool
+855-3rd-st-317,2027-01-01,315000,2026-12-04,mar_tool
 855-3rd-st-318,2023-07-19,300900,2020-08-01,mar_tool
 855-3rd-st-318,2026-06-07,319500,2025-07-15,mar_tool
 855-3rd-st-318,2026-10-01,326500,2025-07-15,mar_tool
@@ -268172,6 +268376,7 @@ unit_id,observed_at,mar_amount_cents,tenancy_date,source
 858-lincoln-blvd-1,2023-09-01,169600,2022-07-16,portal_mar_report
 858-lincoln-blvd-1,2026-06-07,150000,2025-04-15,mar_tool
 858-lincoln-blvd-1,2026-10-01,153900,2025-04-15,mar_tool
+858-lincoln-blvd-1,2027-01-01,159900,2026-12-01,mar_tool
 858-lincoln-blvd-2,2023-07-19,95600,1999-06-02,mar_tool
 858-lincoln-blvd-2,2023-09-01,98300,1999-06-02,portal_mar_report
 858-lincoln-blvd-2,2024-09-01,101200,1999-06-02,portal_mar_report
@@ -268952,6 +269157,7 @@ unit_id,observed_at,mar_amount_cents,tenancy_date,source
 901-euclid-st-3,2024-09-01,207500,2014-02-15,portal_mar_report
 901-euclid-st-3,2026-06-07,212300,2014-02-15,mar_tool
 901-euclid-st-3,2026-10-01,217800,2014-02-15,mar_tool
+901-euclid-st-3,2027-01-01,260000,2026-11-01,mar_tool
 901-euclid-st-4,2012-09-01,62700,,portal_mar_report
 901-euclid-st-4,2013-09-01,63300,,portal_mar_report
 901-euclid-st-4,2014-09-01,63800,,portal_mar_report
@@ -273388,6 +273594,7 @@ unit_id,observed_at,mar_amount_cents,tenancy_date,source
 914-7th-st-10,2023-09-01,136100,,portal_mar_report
 914-7th-st-10,2026-06-07,143400,,mar_tool
 914-7th-st-10,2026-10-01,147100,,mar_tool
+914-7th-st-10,2027-01-01,453000,2024-08-01,mar_tool
 914-7th-st-11,2013-09-01,172400,2005-08-27,portal_mar_report
 914-7th-st-11,2014-09-01,173800,2005-08-27,portal_mar_report
 914-7th-st-11,2015-09-01,174500,2005-08-27,portal_mar_report
@@ -276647,6 +276854,7 @@ unit_id,observed_at,mar_amount_cents,tenancy_date,source
 920-10th-st,2023-07-19,281200,2000-05-10,mar_tool
 920-10th-st,2023-09-01,287900,2000-05-10,portal_mar_report
 920-10th-st,2026-06-07,295500,2000-05-10,mar_tool
+920-10th-st,2027-01-01,308500,2000-05-10,mar_tool
 920-20th-st,2021-09-01,138700,2006-11-01,portal_mar_report
 920-20th-st,2023-07-19,142900,2006-11-01,mar_tool
 920-20th-st,2023-09-01,146900,2006-11-01,portal_mar_report
@@ -279015,6 +279223,7 @@ unit_id,observed_at,mar_amount_cents,tenancy_date,source
 924-21st-st-6,2024-09-01,271000,2014-05-28,portal_mar_report
 924-21st-st-6,2026-06-07,277000,2014-05-28,mar_tool
 924-21st-st-6,2026-10-01,284000,2014-05-28,mar_tool
+924-21st-st-6,2027-01-01,393000,2024-03-17,mar_tool
 924-26th-st,2023-07-19,0,,mar_tool
 924-4th-st-1,2012-09-01,100000,,portal_mar_report
 924-4th-st-1,2013-09-01,101000,,portal_mar_report
@@ -286236,6 +286445,7 @@ unit_id,observed_at,mar_amount_cents,tenancy_date,source
 938-10th-st-9,2024-09-01,213200,2009-03-16,portal_mar_report
 938-10th-st-9,2026-06-07,309500,2025-08-01,mar_tool
 938-10th-st-9,2026-10-01,316500,2025-08-01,mar_tool
+938-10th-st-9,2027-01-01,308500,2026-10-01,mar_tool
 938-11th-st,2021-09-01,171500,2012-07-04,portal_mar_report
 938-11th-st,2023-07-19,176600,2012-07-04,mar_tool
 938-11th-st,2023-09-01,181500,2012-07-04,portal_mar_report
@@ -287811,6 +288021,7 @@ unit_id,observed_at,mar_amount_cents,tenancy_date,source
 942-7th-st-6,2024-09-01,453800,2021-10-01,portal_mar_report
 942-7th-st-6,2026-06-07,459800,2021-10-01,mar_tool
 942-7th-st-6,2026-10-01,466800,2021-10-01,mar_tool
+942-7th-st-6,2027-01-01,514500,2026-10-29,mar_tool
 942-7th-st-7,2012-09-01,129200,,portal_mar_report
 942-7th-st-7,2013-09-01,130500,,portal_mar_report
 942-7th-st-7,2014-09-01,131500,,portal_mar_report
@@ -289378,6 +289589,7 @@ unit_id,observed_at,mar_amount_cents,tenancy_date,source
 947-11th-st-3,2023-11-20,340000,2023-11-20,portal_mar_report
 947-11th-st-3,2026-06-07,346000,2023-11-20,mar_tool
 947-11th-st-3,2026-10-01,330000,2026-07-15,mar_tool
+947-11th-st-3,2027-01-01,330000,2026-12-01,mar_tool
 947-11th-st-4,2012-09-01,186800,2010-05-11,portal_mar_report
 947-11th-st-4,2013-09-01,188700,2010-05-11,portal_mar_report
 947-11th-st-4,2014-09-01,190100,2010-05-11,portal_mar_report
@@ -291764,6 +291976,7 @@ unit_id,observed_at,mar_amount_cents,tenancy_date,source
 950-4th-st-101,2023-09-01,458700,2022-04-15,portal_mar_report
 950-4th-st-101,2026-06-07,440000,2024-11-01,mar_tool
 950-4th-st-101,2026-10-01,447000,2024-11-01,mar_tool
+950-4th-st-101,2027-01-01,449500,2026-10-01,mar_tool
 950-4th-st-102,2012-09-01,115500,,portal_mar_report
 950-4th-st-102,2013-09-01,116700,,portal_mar_report
 950-4th-st-102,2014-09-01,117600,,portal_mar_report
@@ -291806,6 +292019,7 @@ unit_id,observed_at,mar_amount_cents,tenancy_date,source
 950-4th-st-201,2023-09-01,368200,2021-08-24,portal_mar_report
 950-4th-st-201,2026-06-07,365000,2024-11-01,mar_tool
 950-4th-st-201,2026-10-01,372000,2024-11-01,mar_tool
+950-4th-st-201,2027-01-01,407000,2026-04-24,mar_tool
 950-4th-st-202,2012-09-01,263000,2009-08-03,portal_mar_report
 950-4th-st-202,2013-09-01,265600,2009-08-03,portal_mar_report
 950-4th-st-202,2014-09-01,267000,2009-08-03,portal_mar_report
@@ -291860,6 +292074,7 @@ unit_id,observed_at,mar_amount_cents,tenancy_date,source
 950-4th-st-205,2024-09-01,291100,2021-04-10,portal_mar_report
 950-4th-st-205,2026-06-07,297100,2021-04-10,mar_tool
 950-4th-st-205,2026-10-01,304100,2021-04-10,mar_tool
+950-4th-st-205,2027-01-01,388000,2026-09-16,mar_tool
 950-4th-st-206,2012-09-01,303700,2011-02-23,portal_mar_report
 950-4th-st-206,2013-10-03,367800,2013-10-03,portal_mar_report
 950-4th-st-206,2014-09-01,399800,2014-07-01,portal_mar_report
@@ -292097,6 +292312,7 @@ unit_id,observed_at,mar_amount_cents,tenancy_date,source
 950-4th-st-312,2024-09-01,286600,2021-07-02,portal_mar_report
 950-4th-st-312,2026-06-07,492500,2025-04-25,mar_tool
 950-4th-st-312,2026-10-01,499500,2025-04-25,mar_tool
+950-4th-st-312,2027-01-01,345800,2026-08-14,mar_tool
 950-4th-st-313,2012-09-01,115100,,portal_mar_report
 950-4th-st-313,2013-09-01,116300,,portal_mar_report
 950-4th-st-313,2014-09-01,117200,,portal_mar_report
@@ -292146,6 +292362,7 @@ unit_id,observed_at,mar_amount_cents,tenancy_date,source
 950-4th-st-402,2024-09-01,450000,2024-08-27,portal_mar_report
 950-4th-st-402,2026-06-07,456000,2024-08-27,mar_tool
 950-4th-st-402,2026-10-01,463000,2024-08-27,mar_tool
+950-4th-st-402,2027-01-01,402600,2026-09-09,mar_tool
 950-4th-st-403,2012-09-01,281500,2004-09-19,portal_mar_report
 950-4th-st-403,2013-09-01,284300,2004-09-19,portal_mar_report
 950-4th-st-403,2014-09-01,285700,2004-09-19,portal_mar_report
@@ -292182,6 +292399,7 @@ unit_id,observed_at,mar_amount_cents,tenancy_date,source
 950-4th-st-410,2023-07-19,443600,2021-09-20,mar_tool
 950-4th-st-410,2026-06-07,463900,2021-09-20,mar_tool
 950-4th-st-410,2026-10-01,470900,2021-09-20,mar_tool
+950-4th-st-410,2027-01-01,477000,2026-05-22,mar_tool
 950-4th-st-411,2023-07-19,385000,2021-11-02,mar_tool
 950-4th-st-411,2026-06-07,457500,2025-04-11,mar_tool
 950-4th-st-411,2026-10-01,464500,2025-04-11,mar_tool
@@ -292191,6 +292409,7 @@ unit_id,observed_at,mar_amount_cents,tenancy_date,source
 950-4th-st-413,2023-07-19,280100,2009-11-17,mar_tool
 950-4th-st-413,2026-06-07,300400,2009-11-17,mar_tool
 950-4th-st-413,2026-10-01,307400,2009-11-17,mar_tool
+950-4th-st-413,2027-01-01,355800,2026-07-20,mar_tool
 950-4th-st-414,2023-07-19,375500,2022-04-22,mar_tool
 950-4th-st-414,2026-06-07,470000,2025-03-15,mar_tool
 950-4th-st-414,2026-10-01,477000,2025-03-15,mar_tool
